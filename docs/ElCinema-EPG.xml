@@ -60,6 +60,9 @@
   <channel id="elcinema.1174">
     <display-name lang="en">Al Kahera Wal Nas TV Channel</display-name>
   </channel>
+  <channel id="elcinema.1176">
+    <display-name lang="en">Cima Channel</display-name>
+  </channel>
   <channel id="elcinema.1177">
     <display-name lang="en">Sama Dubai Channel</display-name>
   </channel>
@@ -300,9 +303,6 @@
   <channel id="elcinema.1405">
     <display-name lang="en">One Drama Channel</display-name>
   </channel>
-  <programme start="20261218084500 +0100" stop="20261218093000 +0100" channel="elcinema.1101">
-    <title lang="en">Captain Azouz S1</title>
-  </programme>
   <programme start="20261218230000 +0100" stop="20261219020000 +0100" channel="elcinema.1101">
     <title lang="en">Sabah El Khair Ya Masr</title>
   </programme>
@@ -348,8 +348,11 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1101">
     <title lang="en">Keed Al-Nesa 1</title>
   </programme>
-  <programme start="20261218084500 +0100" stop="20261218093000 +0100" channel="elcinema.1119">
-    <title lang="en">Captain Azouz S3</title>
+  <programme start="20261220230000 +0100" stop="20261221020000 +0100" channel="elcinema.1101">
+    <title lang="en">Sabah El Khair Ya Masr</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1101">
+    <title lang="en">Keed Al-Nesa 1</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219020000 +0100" channel="elcinema.1119">
     <title lang="en">Sabah El Khair Ya Masr</title>
@@ -402,23 +405,8 @@
   <programme start="20261220130000 +0100" stop="20261220140000 +0100" channel="elcinema.1119">
     <title lang="en">Altaasiea</title>
   </programme>
-  <programme start="20261218050000 +0100" stop="20261218070000 +0100" channel="elcinema.1127">
-    <title lang="en">MBC Fy Esbo'a</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1127">
-    <title lang="en">Al Satr Al Awsat</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218093000 +0100" channel="elcinema.1127">
-    <title lang="en">Top Chef Vip</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218110000 +0100" channel="elcinema.1127">
-    <title lang="en">Kalam Nawaem</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1127">
-    <title lang="en">Akhbar MBC</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218140000 +0100" channel="elcinema.1127">
-    <title lang="en">Big Time Podcast</title>
+  <programme start="20261220230000 +0100" stop="20261221020000 +0100" channel="elcinema.1119">
+    <title lang="en">Sabah El Khair Ya Masr</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218164500 +0100" channel="elcinema.1127">
     <title lang="en">Top Chef Vip</title>
@@ -513,20 +501,44 @@
   <programme start="20261220200200 +0100" stop="20261220213000 +0100" channel="elcinema.1127">
     <title lang="en">Top Chef Vip</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261220234500 +0100" channel="elcinema.1127">
+    <title lang="en">Yassin Abdul Malik</title>
+  </programme>
+  <programme start="20261220234500 +0100" stop="20261221000000 +0100" channel="elcinema.1127">
+    <title lang="en">Sekket Safar 2</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221003000 +0100" channel="elcinema.1127">
+    <title lang="en">Far Away S3</title>
+  </programme>
+  <programme start="20261221003000 +0100" stop="20261221011500 +0100" channel="elcinema.1127">
+    <title lang="en">Kan Ya Makan</title>
+  </programme>
+  <programme start="20261221011500 +0100" stop="20261221020000 +0100" channel="elcinema.1127">
+    <title lang="en">Al Batal</title>
+  </programme>
   <programme start="20261221161500 +0100" stop="20261221164500 +0100" channel="elcinema.1127">
     <title lang="en">Far Away S3</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218080000 +0100" channel="elcinema.1128">
-    <title lang="en">The Man Who Knew Infinity</title>
+  <programme start="20261221164500 +0100" stop="20261221173000 +0100" channel="elcinema.1127">
+    <title lang="en">Yassin Abdul Malik</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218093500 +0100" channel="elcinema.1128">
-    <title lang="en">xXx: State of the Union</title>
+  <programme start="20261221173000 +0100" stop="20261221181500 +0100" channel="elcinema.1127">
+    <title lang="en">Ahla Naseeb</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218120000 +0100" channel="elcinema.1128">
-    <title lang="en">Bad Boys for Life</title>
+  <programme start="20261221181500 +0100" stop="20261221190000 +0100" channel="elcinema.1127">
+    <title lang="en">Kan Ya Makan</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218140000 +0100" channel="elcinema.1128">
-    <title lang="en">Bad Boys: Ride or Die</title>
+  <programme start="20261221190000 +0100" stop="20261221193000 +0100" channel="elcinema.1127">
+    <title lang="en">Sekket Safar 2</title>
+  </programme>
+  <programme start="20261221193000 +0100" stop="20261221201500 +0100" channel="elcinema.1127">
+    <title lang="en">Al Batal</title>
+  </programme>
+  <programme start="20261221201500 +0100" stop="20261221210000 +0100" channel="elcinema.1127">
+    <title lang="en">Ahla Naseeb</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221213000 +0100" channel="elcinema.1127">
+    <title lang="en">Far Away S3</title>
   </programme>
   <programme start="20261218140000 +0100" stop="20261218160000 +0100" channel="elcinema.1128">
     <title lang="en">The Beekeeper</title>
@@ -620,51 +632,6 @@
   </programme>
   <programme start="20261220220000 +0100" stop="20261221000000 +0100" channel="elcinema.1128">
     <title lang="en">The Big Sick</title>
-  </programme>
-  <programme start="20261218062000 +0100" stop="20261218070000 +0100" channel="elcinema.1129">
-    <title lang="en">Zay El-Shams</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218074000 +0100" channel="elcinema.1129">
-    <title lang="en">Zay El-Shams</title>
-  </programme>
-  <programme start="20261218074000 +0100" stop="20261218083000 +0100" channel="elcinema.1129">
-    <title lang="en">Zay El-Shams</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218100000 +0100" channel="elcinema.1129">
-    <title lang="en">My Bias, My Boss</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1129">
-    <title lang="en">Houroub</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218112700 +0100" channel="elcinema.1129">
-    <title lang="en">Sins and Roses</title>
-  </programme>
-  <programme start="20261218112700 +0100" stop="20261218115500 +0100" channel="elcinema.1129">
-    <title lang="en">Sins and Roses</title>
-  </programme>
-  <programme start="20261218115500 +0100" stop="20261218122400 +0100" channel="elcinema.1129">
-    <title lang="en">Sins and Roses</title>
-  </programme>
-  <programme start="20261218122400 +0100" stop="20261218125100 +0100" channel="elcinema.1129">
-    <title lang="en">Sins and Roses</title>
-  </programme>
-  <programme start="20261218125100 +0100" stop="20261218133000 +0100" channel="elcinema.1129">
-    <title lang="en">Sins and Roses</title>
-  </programme>
-  <programme start="20261218133000 +0100" stop="20261218140000 +0100" channel="elcinema.1129">
-    <title lang="en">Wild Heart</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218143100 +0100" channel="elcinema.1129">
-    <title lang="en">Wild Heart</title>
-  </programme>
-  <programme start="20261218143100 +0100" stop="20261218145200 +0100" channel="elcinema.1129">
-    <title lang="en">Wild Heart</title>
-  </programme>
-  <programme start="20261218145200 +0100" stop="20261218152200 +0100" channel="elcinema.1129">
-    <title lang="en">Wild Heart</title>
-  </programme>
-  <programme start="20261218152200 +0100" stop="20261218155500 +0100" channel="elcinema.1129">
-    <title lang="en">Wild Heart</title>
   </programme>
   <programme start="20261218155500 +0100" stop="20261218164000 +0100" channel="elcinema.1129">
     <title lang="en">Houroub</title>
@@ -819,12 +786,6 @@
   <programme start="20261220220100 +0100" stop="20261220230000 +0100" channel="elcinema.1129">
     <title lang="en">Kristal</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218115500 +0100" channel="elcinema.1130">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
-  <programme start="20261218143000 +0100" stop="20261218150000 +0100" channel="elcinema.1130">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
   <programme start="20261219000000 +0100" stop="20261219010500 +0100" channel="elcinema.1130">
     <title lang="en">Digimon Beatbreak</title>
   </programme>
@@ -876,44 +837,8 @@
   <programme start="20261220223000 +0100" stop="20261220230500 +0100" channel="elcinema.1130">
     <title lang="en">Mr. Bean</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218071500 +0100" channel="elcinema.1131">
-    <title lang="en">Saraya Abdeen 1</title>
-  </programme>
-  <programme start="20261218071500 +0100" stop="20261218080000 +0100" channel="elcinema.1131">
-    <title lang="en">Mahnoor</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218083700 +0100" channel="elcinema.1131">
-    <title lang="en">Sanawat El Greesh</title>
-  </programme>
-  <programme start="20261218083700 +0100" stop="20261218091300 +0100" channel="elcinema.1131">
-    <title lang="en">Sanawat El Greesh</title>
-  </programme>
-  <programme start="20261218091300 +0100" stop="20261218094800 +0100" channel="elcinema.1131">
-    <title lang="en">Sanawat El Greesh</title>
-  </programme>
-  <programme start="20261218094800 +0100" stop="20261218102400 +0100" channel="elcinema.1131">
-    <title lang="en">Sanawat El Greesh</title>
-  </programme>
-  <programme start="20261218102400 +0100" stop="20261218110000 +0100" channel="elcinema.1131">
-    <title lang="en">Sanawat El Greesh</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218113800 +0100" channel="elcinema.1131">
-    <title lang="en">Lo'bat Hob</title>
-  </programme>
-  <programme start="20261218113800 +0100" stop="20261218121600 +0100" channel="elcinema.1131">
-    <title lang="en">Lo'bat Hob</title>
-  </programme>
-  <programme start="20261218121600 +0100" stop="20261218125500 +0100" channel="elcinema.1131">
-    <title lang="en">Lo'bat Hob</title>
-  </programme>
-  <programme start="20261218125500 +0100" stop="20261218133300 +0100" channel="elcinema.1131">
-    <title lang="en">Lo'bat Hob</title>
-  </programme>
-  <programme start="20261218133300 +0100" stop="20261218141500 +0100" channel="elcinema.1131">
-    <title lang="en">Lo'bat Hob</title>
-  </programme>
-  <programme start="20261218141500 +0100" stop="20261218152300 +0100" channel="elcinema.1131">
-    <title lang="en">Wild Bees</title>
+  <programme start="20261221172000 +0100" stop="20261221175000 +0100" channel="elcinema.1130">
+    <title lang="en">Ridiculousness</title>
   </programme>
   <programme start="20261218152300 +0100" stop="20261218162800 +0100" channel="elcinema.1131">
     <title lang="en">Wild Bees</title>
@@ -1107,20 +1032,44 @@
   <programme start="20261220225300 +0100" stop="20261221003000 +0100" channel="elcinema.1131">
     <title lang="en">El Leaba 4: Dawri El Abtal</title>
   </programme>
+  <programme start="20261220230200 +0100" stop="20261220235500 +0100" channel="elcinema.1131">
+    <title lang="en">Saraya Abdeen 1</title>
+  </programme>
+  <programme start="20261220235500 +0100" stop="20261221003000 +0100" channel="elcinema.1131">
+    <title lang="en">El Leaba 4: Dawri El Abtal</title>
+  </programme>
+  <programme start="20261221003000 +0100" stop="20261221011500 +0100" channel="elcinema.1131">
+    <title lang="en">Lo'bat Hob</title>
+  </programme>
+  <programme start="20261221011500 +0100" stop="20261221020000 +0100" channel="elcinema.1131">
+    <title lang="en">Parineetii</title>
+  </programme>
   <programme start="20261221162800 +0100" stop="20261221170600 +0100" channel="elcinema.1131">
     <title lang="en">Lel Maarees Faqat</title>
   </programme>
-  <programme start="20261218050000 +0100" stop="20261218072500 +0100" channel="elcinema.1132">
-    <title lang="en">Jersey Boys</title>
+  <programme start="20261221170600 +0100" stop="20261221181400 +0100" channel="elcinema.1131">
+    <title lang="en">Wild Bees</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218100000 +0100" channel="elcinema.1132">
-    <title lang="en">Chaos Walking</title>
+  <programme start="20261221181400 +0100" stop="20261221190000 +0100" channel="elcinema.1131">
+    <title lang="en">Parineetii</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218123000 +0100" channel="elcinema.1132">
-    <title lang="en">Batman Begins</title>
+  <programme start="20261221190000 +0100" stop="20261221193800 +0100" channel="elcinema.1131">
+    <title lang="en">Mahnoor</title>
   </programme>
-  <programme start="20261218123000 +0100" stop="20261218150000 +0100" channel="elcinema.1132">
-    <title lang="en">The Dark Knight</title>
+  <programme start="20261221193800 +0100" stop="20261221202900 +0100" channel="elcinema.1131">
+    <title lang="en">Makhraj 7</title>
+  </programme>
+  <programme start="20261221202900 +0100" stop="20261221210000 +0100" channel="elcinema.1131">
+    <title lang="en">El Leaba 4: Dawri El Abtal</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221213800 +0100" channel="elcinema.1131">
+    <title lang="en">Lel Maarees Faqat</title>
+  </programme>
+  <programme start="20261221213800 +0100" stop="20261221222300 +0100" channel="elcinema.1131">
+    <title lang="en">Parineetii</title>
+  </programme>
+  <programme start="20261221222300 +0100" stop="20261221230200 +0100" channel="elcinema.1131">
+    <title lang="en">Mahnoor</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218174500 +0100" channel="elcinema.1132">
     <title lang="en">The Dark Knight Rises</title>
@@ -1193,30 +1142,6 @@
   </programme>
   <programme start="20261220213000 +0100" stop="20261221000000 +0100" channel="elcinema.1132">
     <title lang="en">Batman Begins</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1134">
-    <title lang="en">Teta Zuzu</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1134">
-    <title lang="en">Zienhom</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218100000 +0100" channel="elcinema.1134">
-    <title lang="en">El Amira: Del Heita</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1134">
-    <title lang="en">Hadrat almthm abi</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1134">
-    <title lang="en">Kheet Hareer</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1134">
-    <title lang="en">Teta Zuzu</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1134">
-    <title lang="en">Malaf Serry</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1134">
-    <title lang="en">El Amira: Del Heita</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1134">
     <title lang="en">El Amira: Del Heita</title>
@@ -1365,24 +1290,6 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1134">
     <title lang="en">Zienhom</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218070000 +0100" channel="elcinema.1135">
-    <title lang="en">Zakia Al Zakeya</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1135">
-    <title lang="en">Bayt Buyut</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1135">
-    <title lang="en">Matar Sayef</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1135">
-    <title lang="en">Al Zaqqum</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1135">
-    <title lang="en">Al-Fetewa</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1135">
-    <title lang="en">Muftah Sol</title>
-  </programme>
   <programme start="20261218233000 +0100" stop="20261219000000 +0100" channel="elcinema.1135">
     <title lang="en">Sa'ee Al Bareed</title>
   </programme>
@@ -1479,17 +1386,26 @@
   <programme start="20261220213000 +0100" stop="20261220223000 +0100" channel="elcinema.1135">
     <title lang="en">Al-Fetewa</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1136">
-    <title lang="en">Darb Naar</title>
+  <programme start="20261220233000 +0100" stop="20261221000000 +0100" channel="elcinema.1135">
+    <title lang="en">Sa'ee Al Bareed</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1136">
-    <title lang="en">Fahd El Batal</title>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1135">
+    <title lang="en">Bayt Buyut</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1136">
-    <title lang="en">Kuzey Yildizi</title>
+  <programme start="20261221163000 +0100" stop="20261221170000 +0100" channel="elcinema.1135">
+    <title lang="en">Sa'ee Al Bareed</title>
   </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1136">
-    <title lang="en">Sleepy Hollow S3</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1135">
+    <title lang="en">Matar Sayef</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1135">
+    <title lang="en">Al Zaqqum</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221213000 +0100" channel="elcinema.1135">
+    <title lang="en">Zakia Al Zakeya</title>
+  </programme>
+  <programme start="20261221213000 +0100" stop="20261221223000 +0100" channel="elcinema.1135">
+    <title lang="en">Al-Fetewa</title>
   </programme>
   <programme start="20261219040000 +0100" stop="20261219050000 +0100" channel="elcinema.1136">
     <title lang="en">Kuzey Yildizi</title>
@@ -1545,6 +1461,21 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1136">
     <title lang="en">Fahd El Batal</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1136">
+    <title lang="en">Darb Naar</title>
+  </programme>
+  <programme start="20261221183000 +0100" stop="20261221193000 +0100" channel="elcinema.1136">
+    <title lang="en">Fahd El Batal</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1136">
+    <title lang="en">Sleepy Hollow S3</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1136">
+    <title lang="en">Kuzey Yildizi</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1136">
+    <title lang="en">Fahd El Batal</title>
+  </programme>
   <programme start="20261219074500 +0100" stop="20261219080000 +0100" channel="elcinema.1137">
     <title lang="en">Al Imam El Tayeb</title>
   </programme>
@@ -1578,8 +1509,11 @@
   <programme start="20261220133000 +0100" stop="20261220143000 +0100" channel="elcinema.1137">
     <title lang="en">Wahid min El Nas</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1145">
-    <title lang="en">Sohab Al Ard</title>
+  <programme start="20261221000000 +0100" stop="20261221020000 +0100" channel="elcinema.1137">
+    <title lang="en">4 Sharie Sherif</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221213500 +0100" channel="elcinema.1137">
+    <title lang="en">Al Hayat Al Youm</title>
   </programme>
   <programme start="20261219030000 +0100" stop="20261219040000 +0100" channel="elcinema.1145">
     <title lang="en">Ras Al Afaa</title>
@@ -1611,29 +1545,8 @@
   <programme start="20261220190000 +0100" stop="20261220200000 +0100" channel="elcinema.1145">
     <title lang="en">Sohab Al Ard</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1147">
-    <title lang="en">Darb Al Thahab</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1147">
-    <title lang="en">Qate'e Wareed</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1147">
-    <title lang="en">El Masyada</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1147">
-    <title lang="en">Be 100 Ragel</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1147">
-    <title lang="en">Qabl wa Baad</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1147">
-    <title lang="en">Qate'e Wareed</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1147">
-    <title lang="en">Darb Al Thahab</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1147">
-    <title lang="en">Shabab Emraa</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1145">
+    <title lang="en">Sohab Al Ard</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1147">
     <title lang="en">El Masyada</title>
@@ -1758,20 +1671,29 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1147">
     <title lang="en">El Masyada</title>
   </programme>
-  <programme start="20261218050000 +0100" stop="20261218070000 +0100" channel="elcinema.1148">
-    <title lang="en">Hamlet Freezer</title>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1147">
+    <title lang="en">Qate'e Wareed</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218090000 +0100" channel="elcinema.1148">
-    <title lang="en">El-Toot wel Nabboot</title>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1147">
+    <title lang="en">Darb Al Thahab</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218110000 +0100" channel="elcinema.1148">
-    <title lang="en">El Wesada Elkhalya</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1147">
+    <title lang="en">Be 100 Ragel</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218130000 +0100" channel="elcinema.1148">
-    <title lang="en">Qalb El-Assad</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1147">
+    <title lang="en">Darb Al Thahab</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218150000 +0100" channel="elcinema.1148">
-    <title lang="en">Etla'ooli Barra</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1147">
+    <title lang="en">Qate'e Wareed</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1147">
+    <title lang="en">Qabl wa Baad</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1147">
+    <title lang="en">Shabab Emraa</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1147">
+    <title lang="en">El Masyada</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218170000 +0100" channel="elcinema.1148">
     <title lang="en">Al Matarid</title>
@@ -1845,23 +1767,20 @@
   <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="elcinema.1148">
     <title lang="en">Etla'ooli Barra</title>
   </programme>
-  <programme start="20261218073000 +0100" stop="20261218080000 +0100" channel="elcinema.1149">
-    <title lang="en">Comedytana</title>
+  <programme start="20261220230000 +0100" stop="20261221010000 +0100" channel="elcinema.1148">
+    <title lang="en">Aalzero</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1149">
-    <title lang="en">Mataha</title>
+  <programme start="20261221010000 +0100" stop="20261221030000 +0100" channel="elcinema.1148">
+    <title lang="en">Microphone</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1149">
-    <title lang="en">Al Yateem</title>
+  <programme start="20261221170000 +0100" stop="20261221190000 +0100" channel="elcinema.1148">
+    <title lang="en">Hala Show</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1149">
-    <title lang="en">Khotuwat Saghira</title>
+  <programme start="20261221190000 +0100" stop="20261221210000 +0100" channel="elcinema.1148">
+    <title lang="en">Alhabu al'awal</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1149">
-    <title lang="en">Omour Eayilia</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1149">
-    <title lang="en">Hawl El Mamlka</title>
+  <programme start="20261221210000 +0100" stop="20261221230000 +0100" channel="elcinema.1148">
+    <title lang="en">Jawab E'teqal</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218160000 +0100" channel="elcinema.1149">
     <title lang="en">Comedytana</title>
@@ -1959,29 +1878,20 @@
   <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="elcinema.1149">
     <title lang="en">El Badla</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1156">
-    <title lang="en">Bel Hagm el A'eli</title>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1149">
+    <title lang="en">Al Yateem</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1156">
-    <title lang="en">Wagh el qamar</title>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1149">
+    <title lang="en">Mataha</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1156">
-    <title lang="en">Fih Haga ghalat</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1149">
+    <title lang="en">Mataha</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1156">
-    <title lang="en">Ali El Zaibaq</title>
+  <programme start="20261221193000 +0100" stop="20261221200000 +0100" channel="elcinema.1149">
+    <title lang="en">Comedytana</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1156">
-    <title lang="en">Al Thalab</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1156">
-    <title lang="en">Al-Ragol Al-Akhar</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1156">
-    <title lang="en">Al-Ragol Al-Akhar</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218140000 +0100" channel="elcinema.1156">
-    <title lang="en">Masaa Alfan</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1149">
+    <title lang="en">Khotuwat Saghira</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219000000 +0100" channel="elcinema.1156">
     <title lang="en">Wagh el qamar</title>
@@ -2121,20 +2031,35 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1156">
     <title lang="en">Bel Hagm el A'eli</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1156">
+    <title lang="en">Wagh el qamar</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1156">
+    <title lang="en">Fih Haga ghalat</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1156">
+    <title lang="en">Al Thalab</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1156">
     <title lang="en">Wagh el qamar</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1168">
-    <title lang="en">Majnoon Fiki</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1156">
+    <title lang="en">Fih Haga ghalat</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218104500 +0100" channel="elcinema.1168">
-    <title lang="en">Win Kenti 1</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1156">
+    <title lang="en">Al Thalab</title>
   </programme>
-  <programme start="20261218104500 +0100" stop="20261218114500 +0100" channel="elcinema.1168">
-    <title lang="en">Ala Safeeh Sakhin</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1156">
+    <title lang="en">Al-Ragol Al-Akhar</title>
   </programme>
-  <programme start="20261218123000 +0100" stop="20261218133000 +0100" channel="elcinema.1168">
-    <title lang="en">Aser</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1156">
+    <title lang="en">Al-Ragol Al-Akhar</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1156">
+    <title lang="en">Al-Masraweya 1 :Al-Fagr Fi Bashnin</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1156">
+    <title lang="en">Bel Hagm el A'eli</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219000000 +0100" channel="elcinema.1168">
     <title lang="en">Ala Safeeh Sakhin</title>
@@ -2160,23 +2085,8 @@
   <programme start="20261220222000 +0100" stop="20261220230000 +0100" channel="elcinema.1168">
     <title lang="en">Wa Ashraqat El Shams</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1169">
-    <title lang="en">Mehmed: Sultan of Conquests S3</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1169">
-    <title lang="en">Velvet. El Nuevo Imperio</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1169">
-    <title lang="en">Sohab Al Ard</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1169">
-    <title lang="en">Mehmed: Sultan of Conquests S3</title>
-  </programme>
-  <programme start="20261218133000 +0100" stop="20261218143000 +0100" channel="elcinema.1169">
-    <title lang="en">Sohab Al Ard</title>
-  </programme>
-  <programme start="20261218143000 +0100" stop="20261218153000 +0100" channel="elcinema.1169">
-    <title lang="en">Al Miq'ad Al Akheer</title>
+  <programme start="20261221222000 +0100" stop="20261221230000 +0100" channel="elcinema.1168">
+    <title lang="en">Wa Ashraqat El Shams</title>
   </programme>
   <programme start="20261219000000 +0100" stop="20261219010000 +0100" channel="elcinema.1169">
     <title lang="en">Al Miq'ad Al Akheer</title>
@@ -2232,14 +2142,23 @@
   <programme start="20261220163000 +0100" stop="20261220173000 +0100" channel="elcinema.1169">
     <title lang="en">Al Miq'ad Al Akheer</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1174">
-    <title lang="en">El Tawoos</title>
+  <programme start="20261220233000 +0100" stop="20261221003000 +0100" channel="elcinema.1169">
+    <title lang="en">Mehmed: Sultan of Conquests S3</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1174">
-    <title lang="en">Kalabsh</title>
+  <programme start="20261221163000 +0100" stop="20261221170000 +0100" channel="elcinema.1169">
+    <title lang="en">Al Miq'ad Al Akheer</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1174">
-    <title lang="en">Hebr Sery</title>
+  <programme start="20261221170000 +0100" stop="20261221183000 +0100" channel="elcinema.1169">
+    <title lang="en">Mehmed: Sultan of Conquests S3</title>
+  </programme>
+  <programme start="20261221183000 +0100" stop="20261221190000 +0100" channel="elcinema.1169">
+    <title lang="en">Mehmed: Sultan of Conquests S3</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221193000 +0100" channel="elcinema.1169">
+    <title lang="en">Mehmed: Sultan of Conquests S3</title>
+  </programme>
+  <programme start="20261221223000 +0100" stop="20261221233000 +0100" channel="elcinema.1169">
+    <title lang="en">Velvet. El Nuevo Imperio</title>
   </programme>
   <programme start="20261218152500 +0100" stop="20261218162900 +0100" channel="elcinema.1174">
     <title lang="en">El Tawoos</title>
@@ -2304,17 +2223,110 @@
   <programme start="20261220162900 +0100" stop="20261220173000 +0100" channel="elcinema.1174">
     <title lang="en">Kalabsh</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218093000 +0100" channel="elcinema.1177">
-    <title lang="en">Al Sirk</title>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1174">
+    <title lang="en">El Tawoos</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1177">
-    <title lang="en">Totabaq Al Shorot Wa Al Ahkam</title>
+  <programme start="20261221163000 +0100" stop="20261221173000 +0100" channel="elcinema.1174">
+    <title lang="en">Kalabsh</title>
   </programme>
-  <programme start="20261218123000 +0100" stop="20261218133000 +0100" channel="elcinema.1177">
-    <title lang="en">Um Raja</title>
+  <programme start="20261221173000 +0100" stop="20261221180000 +0100" channel="elcinema.1174">
+    <title lang="en">Hussein Alaa Alhwa</title>
   </programme>
-  <programme start="20261218143000 +0100" stop="20261218150000 +0100" channel="elcinema.1177">
-    <title lang="en">Al Sirk</title>
+  <programme start="20261221200000 +0100" stop="20261221203000 +0100" channel="elcinema.1174">
+    <title lang="en">Hussein Alaa Alhwa</title>
+  </programme>
+  <programme start="20261221203000 +0100" stop="20261221210000 +0100" channel="elcinema.1174">
+    <title lang="en">Al Kamira Al Khafia</title>
+  </programme>
+  <programme start="20261218150000 +0100" stop="20261218170000 +0100" channel="elcinema.1176">
+    <title lang="en">Maan Sanabdaa Men Gadid</title>
+  </programme>
+  <programme start="20261218230000 +0100" stop="20261219010000 +0100" channel="elcinema.1176">
+    <title lang="en">Khali El-Demagh Sahie</title>
+  </programme>
+  <programme start="20261219010000 +0100" stop="20261219030000 +0100" channel="elcinema.1176">
+    <title lang="en">Maan Sanabdaa Men Gadid</title>
+  </programme>
+  <programme start="20261219030000 +0100" stop="20261219050000 +0100" channel="elcinema.1176">
+    <title lang="en">Nazwa</title>
+  </programme>
+  <programme start="20261219050000 +0100" stop="20261219070000 +0100" channel="elcinema.1176">
+    <title lang="en">Darb el labanna</title>
+  </programme>
+  <programme start="20261219070000 +0100" stop="20261219090000 +0100" channel="elcinema.1176">
+    <title lang="en">Jameiat qutil alzawajat alhazalia</title>
+  </programme>
+  <programme start="20261219090000 +0100" stop="20261219110000 +0100" channel="elcinema.1176">
+    <title lang="en">Naeimat fakihat muharama</title>
+  </programme>
+  <programme start="20261219110000 +0100" stop="20261219130000 +0100" channel="elcinema.1176">
+    <title lang="en">Eleyal Herbit</title>
+  </programme>
+  <programme start="20261219130000 +0100" stop="20261219150000 +0100" channel="elcinema.1176">
+    <title lang="en">Sabreen</title>
+  </programme>
+  <programme start="20261219150000 +0100" stop="20261219170000 +0100" channel="elcinema.1176">
+    <title lang="en">Samora Wi Al-Bent Al-Amora</title>
+  </programme>
+  <programme start="20261219170000 +0100" stop="20261219190000 +0100" channel="elcinema.1176">
+    <title lang="en">Alziyarat al akhira</title>
+  </programme>
+  <programme start="20261219190000 +0100" stop="20261219210000 +0100" channel="elcinema.1176">
+    <title lang="en">Yasmine</title>
+  </programme>
+  <programme start="20261219210000 +0100" stop="20261219230000 +0100" channel="elcinema.1176">
+    <title lang="en">Turist Ömer Arabistan'da</title>
+  </programme>
+  <programme start="20261219230000 +0100" stop="20261220010000 +0100" channel="elcinema.1176">
+    <title lang="en">Naeimat fakihat muharama</title>
+  </programme>
+  <programme start="20261220010000 +0100" stop="20261220030000 +0100" channel="elcinema.1176">
+    <title lang="en">Samora Wi Al-Bent Al-Amora</title>
+  </programme>
+  <programme start="20261220030000 +0100" stop="20261220050000 +0100" channel="elcinema.1176">
+    <title lang="en">Eleyal Herbit</title>
+  </programme>
+  <programme start="20261220050000 +0100" stop="20261220070000 +0100" channel="elcinema.1176">
+    <title lang="en">Sabreen</title>
+  </programme>
+  <programme start="20261220070000 +0100" stop="20261220090000 +0100" channel="elcinema.1176">
+    <title lang="en">Aabeed El Maal</title>
+  </programme>
+  <programme start="20261220090000 +0100" stop="20261220110000 +0100" channel="elcinema.1176">
+    <title lang="en">Oreedo Kholan</title>
+  </programme>
+  <programme start="20261220110000 +0100" stop="20261220130000 +0100" channel="elcinema.1176">
+    <title lang="en">Ayam alrueb</title>
+  </programme>
+  <programme start="20261220130000 +0100" stop="20261220150000 +0100" channel="elcinema.1176">
+    <title lang="en">The Lucky</title>
+  </programme>
+  <programme start="20261220150000 +0100" stop="20261220170000 +0100" channel="elcinema.1176">
+    <title lang="en">Dunia Abdul Gabbar</title>
+  </programme>
+  <programme start="20261220170000 +0100" stop="20261220190000 +0100" channel="elcinema.1176">
+    <title lang="en">Khatiyat malak</title>
+  </programme>
+  <programme start="20261220190000 +0100" stop="20261220210000 +0100" channel="elcinema.1176">
+    <title lang="en">Thawrat almadina</title>
+  </programme>
+  <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="elcinema.1176">
+    <title lang="en">Mamnue liltalaba</title>
+  </programme>
+  <programme start="20261220230000 +0100" stop="20261221010000 +0100" channel="elcinema.1176">
+    <title lang="en">Oreedo Kholan</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221030000 +0100" channel="elcinema.1176">
+    <title lang="en">Dunia Abdul Gabbar</title>
+  </programme>
+  <programme start="20261221170000 +0100" stop="20261221190000 +0100" channel="elcinema.1176">
+    <title lang="en">Almukhbir</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221210000 +0100" channel="elcinema.1176">
+    <title lang="en">Jameiat qutil alzawajat alhazalia</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221230000 +0100" channel="elcinema.1176">
+    <title lang="en">Amraa mae alshaytan</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218163000 +0100" channel="elcinema.1177">
     <title lang="en">Hdood El-Shar</title>
@@ -2382,12 +2394,6 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1177">
     <title lang="en">Totabaq Al Shorot Wa Al Ahkam</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1188">
-    <title lang="en">Al Nwaylati</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218133500 +0100" channel="elcinema.1188">
-    <title lang="en">Hayah La Toshbihni</title>
-  </programme>
   <programme start="20261218231500 +0100" stop="20261219000000 +0100" channel="elcinema.1188">
     <title lang="en">Al Nwaylati</title>
   </programme>
@@ -2424,11 +2430,14 @@
   <programme start="20261220214500 +0100" stop="20261220221500 +0100" channel="elcinema.1188">
     <title lang="en">N'eama El Avoccato</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1193">
-    <title lang="en">Doos Banzeen</title>
+  <programme start="20261220231500 +0100" stop="20261221000000 +0100" channel="elcinema.1188">
+    <title lang="en">Al Nwaylati</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218133000 +0100" channel="elcinema.1193">
-    <title lang="en">Bab Al Khalq</title>
+  <programme start="20261221164000 +0100" stop="20261221171500 +0100" channel="elcinema.1188">
+    <title lang="en">Al Nwaylati</title>
+  </programme>
+  <programme start="20261221214500 +0100" stop="20261221221500 +0100" channel="elcinema.1188">
+    <title lang="en">N'eama El Avoccato</title>
   </programme>
   <programme start="20261219040000 +0100" stop="20261219050000 +0100" channel="elcinema.1193">
     <title lang="en">Rehlet Al-Milyoun</title>
@@ -2469,32 +2478,8 @@
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1193">
     <title lang="en">Ithbat Nasab</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1194">
-    <title lang="en">Lost in Someone's Love</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1194">
-    <title lang="en">Dar Gharib</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1194">
-    <title lang="en">Wild Bees</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1194">
-    <title lang="en">Hakim Basha</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1194">
-    <title lang="en">Melh wa Somra</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1194">
-    <title lang="en">The Pit S4</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1194">
-    <title lang="en">Dar Gharib</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1194">
-    <title lang="en">Lost in Someone's Love</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1194">
-    <title lang="en">Al Maddah 6: Ostorat Al Nehaya</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1193">
+    <title lang="en">Akhir Al Nahar</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1194">
     <title lang="en">Bab Al-Hara 5</title>
@@ -2643,14 +2628,35 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1194">
     <title lang="en">Hakim Basha</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1194">
+    <title lang="en">Melh wa Somra</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1194">
+    <title lang="en">Bab Al-Hara 5</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1194">
+    <title lang="en">Qanon Omar</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1194">
     <title lang="en">Wild Bees</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1198">
-    <title lang="en">Ajaza Maftouha</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1194">
+    <title lang="en">Dar Gharib</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1198">
-    <title lang="en">El Nos El Tany</title>
+  <programme start="20261221180000 +0100" stop="20261221185500 +0100" channel="elcinema.1194">
+    <title lang="en">The Pit S4</title>
+  </programme>
+  <programme start="20261221185500 +0100" stop="20261221200000 +0100" channel="elcinema.1194">
+    <title lang="en">Bab Al-Hara 5</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210500 +0100" channel="elcinema.1194">
+    <title lang="en">Qanon Omar</title>
+  </programme>
+  <programme start="20261221210500 +0100" stop="20261221215400 +0100" channel="elcinema.1194">
+    <title lang="en">Lost in Someone's Love</title>
+  </programme>
+  <programme start="20261221215400 +0100" stop="20261221230000 +0100" channel="elcinema.1194">
+    <title lang="en">Al Prince</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219010000 +0100" channel="elcinema.1198">
     <title lang="en">El Nos El Tany</title>
@@ -2702,33 +2708,6 @@
   </programme>
   <programme start="20261220180000 +0100" stop="20261220190000 +0100" channel="elcinema.1198">
     <title lang="en">El Nos El Tany</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1199">
-    <title lang="en">Ana Shahira ... Ana Al-Kha'in</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1199">
-    <title lang="en">Gamal El Harim</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1199">
-    <title lang="en">Hekayat Banat 4</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1199">
-    <title lang="en">Ana Shahira ... Ana Al-Kha'in</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1199">
-    <title lang="en">Gamal El Harim</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1199">
-    <title lang="en">Hekayat Banat 4</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1199">
-    <title lang="en">Zelzal</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1199">
-    <title lang="en">Ajaza Maftouha</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1199">
-    <title lang="en">Bain El Sotour</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1199">
     <title lang="en">El Nos El Tany</title>
@@ -2877,12 +2856,6 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1199">
     <title lang="en">El Nos El Tany</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218100000 +0100" channel="elcinema.1203">
-    <title lang="en">Maakom Mona El Shazly</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1203">
-    <title lang="en">El Amira: Del Heita</title>
-  </programme>
   <programme start="20261218140000 +0100" stop="20261218160000 +0100" channel="elcinema.1203">
     <title lang="en">Maakom Mona El Shazly</title>
   </programme>
@@ -2912,30 +2885,6 @@
   </programme>
   <programme start="20261220200000 +0100" stop="20261220220000 +0100" channel="elcinema.1203">
     <title lang="en">El Amira: Del Heita</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1204">
-    <title lang="en">Destiny Game</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1204">
-    <title lang="en">The Octopus</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1204">
-    <title lang="en">A Stranger With Me</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1204">
-    <title lang="en">Great Troubles</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1204">
-    <title lang="en">Youthful Days</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1204">
-    <title lang="en">Mastooran S2</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1204">
-    <title lang="en">Destiny Game</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218150000 +0100" channel="elcinema.1204">
-    <title lang="en">In the Arms of the Tree</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1204">
     <title lang="en">Great Troubles</title>
@@ -3063,26 +3012,35 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1204">
     <title lang="en">Youthful Days</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1204">
+    <title lang="en">Mastooran S2</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1204">
+    <title lang="en">Destiny Game</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1204">
+    <title lang="en">The Octopus</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1204">
     <title lang="en">Youthful Days</title>
   </programme>
-  <programme start="20261218052500 +0100" stop="20261218083000 +0100" channel="elcinema.1205">
-    <title lang="en">Eyal Iblis</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1204">
+    <title lang="en">Mastooran S2</title>
   </programme>
-  <programme start="20261218083000 +0100" stop="20261218101500 +0100" channel="elcinema.1205">
-    <title lang="en">Bahebek</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1204">
+    <title lang="en">Destiny Game</title>
   </programme>
-  <programme start="20261218101500 +0100" stop="20261218120000 +0100" channel="elcinema.1205">
-    <title lang="en">El Hana Elly Ana Feeh</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1204">
+    <title lang="en">The Octopus</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218134500 +0100" channel="elcinema.1205">
-    <title lang="en">Beit El Ruby</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1204">
+    <title lang="en">A Stranger With Me</title>
   </programme>
-  <programme start="20261218134500 +0100" stop="20261218152000 +0100" channel="elcinema.1205">
-    <title lang="en">ويك إند</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1204">
+    <title lang="en">Great Troubles</title>
   </programme>
-  <programme start="20261218152000 +0100" stop="20261218154000 +0100" channel="elcinema.1205">
-    <title lang="en">Qest Shorty</title>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1204">
+    <title lang="en">Youthful Days</title>
   </programme>
   <programme start="20261218154000 +0100" stop="20261218171500 +0100" channel="elcinema.1205">
     <title lang="en">No Other Land</title>
@@ -3186,26 +3144,26 @@
   <programme start="20261220225000 +0100" stop="20261221003000 +0100" channel="elcinema.1205">
     <title lang="en">Bahebek</title>
   </programme>
+  <programme start="20261221003500 +0100" stop="20261221021500 +0100" channel="elcinema.1205">
+    <title lang="en">El Batta El Safra</title>
+  </programme>
   <programme start="20261221161000 +0100" stop="20261221170000 +0100" channel="elcinema.1205">
     <title lang="en">Suits</title>
   </programme>
-  <programme start="20261218053000 +0100" stop="20261218071500 +0100" channel="elcinema.1211">
-    <title lang="en">Birds of Prey</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1205">
+    <title lang="en">Al Board</title>
   </programme>
-  <programme start="20261218071500 +0100" stop="20261218085000 +0100" channel="elcinema.1211">
-    <title lang="en">Age of Heroes</title>
+  <programme start="20261221180000 +0100" stop="20261221193500 +0100" channel="elcinema.1205">
+    <title lang="en">Al Tagriba El Mexicia</title>
   </programme>
-  <programme start="20261218085000 +0100" stop="20261218102000 +0100" channel="elcinema.1211">
-    <title lang="en">Ghost Ship</title>
+  <programme start="20261221193500 +0100" stop="20261221211500 +0100" channel="elcinema.1205">
+    <title lang="en">Bahebek</title>
   </programme>
-  <programme start="20261218102000 +0100" stop="20261218120500 +0100" channel="elcinema.1211">
-    <title lang="en">Daredevil</title>
+  <programme start="20261221211500 +0100" stop="20261221225500 +0100" channel="elcinema.1205">
+    <title lang="en">El Hana Elly Ana Feeh</title>
   </programme>
-  <programme start="20261218120500 +0100" stop="20261218133500 +0100" channel="elcinema.1211">
-    <title lang="en">Saw V</title>
-  </programme>
-  <programme start="20261218133500 +0100" stop="20261218150500 +0100" channel="elcinema.1211">
-    <title lang="en">Saw VI</title>
+  <programme start="20261221225500 +0100" stop="20261222003500 +0100" channel="elcinema.1205">
+    <title lang="en">Beit El Ruby</title>
   </programme>
   <programme start="20261218150500 +0100" stop="20261218164500 +0100" channel="elcinema.1211">
     <title lang="en">JCVD</title>
@@ -3279,20 +3237,14 @@
   <programme start="20261220213000 +0100" stop="20261220232000 +0100" channel="elcinema.1211">
     <title lang="en">Edge of Tomorrow</title>
   </programme>
-  <programme start="20261218054500 +0100" stop="20261218070500 +0100" channel="elcinema.1212">
-    <title lang="en">Sundown</title>
+  <programme start="20261220233500 +0100" stop="20261221032500 +0100" channel="elcinema.1211">
+    <title lang="en">The Lord of the Rings: The Two Towers</title>
   </programme>
-  <programme start="20261218070500 +0100" stop="20261218090500 +0100" channel="elcinema.1212">
-    <title lang="en">Insomnia</title>
+  <programme start="20261221180000 +0100" stop="20261221203500 +0100" channel="elcinema.1211">
+    <title lang="en">Batman Begins</title>
   </programme>
-  <programme start="20261218090500 +0100" stop="20261218110000 +0100" channel="elcinema.1212">
-    <title lang="en">Free Guy</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218124500 +0100" channel="elcinema.1212">
-    <title lang="en">Author! Author!</title>
-  </programme>
-  <programme start="20261218124500 +0100" stop="20261218142000 +0100" channel="elcinema.1212">
-    <title lang="en">Flicka</title>
+  <programme start="20261221203500 +0100" stop="20261221233500 +0100" channel="elcinema.1211">
+    <title lang="en">Batman v Superman: Dawn of Justice</title>
   </programme>
   <programme start="20261218142000 +0100" stop="20261218160500 +0100" channel="elcinema.1212">
     <title lang="en">Roommates</title>
@@ -3378,18 +3330,6 @@
   <programme start="20261220222500 +0100" stop="20261221002500 +0100" channel="elcinema.1212">
     <title lang="en">Free Guy</title>
   </programme>
-  <programme start="20261218055500 +0100" stop="20261218074000 +0100" channel="elcinema.1213">
-    <title lang="en">Day of Reckoning</title>
-  </programme>
-  <programme start="20261218074000 +0100" stop="20261218095000 +0100" channel="elcinema.1213">
-    <title lang="en">The Little Things</title>
-  </programme>
-  <programme start="20261218095000 +0100" stop="20261218120000 +0100" channel="elcinema.1213">
-    <title lang="en">Superman</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218143500 +0100" channel="elcinema.1213">
-    <title lang="en">Dune</title>
-  </programme>
   <programme start="20261218143500 +0100" stop="20261218162000 +0100" channel="elcinema.1213">
     <title lang="en">Tony</title>
   </programme>
@@ -3468,17 +3408,20 @@
   <programme start="20261220213000 +0100" stop="20261220230500 +0100" channel="elcinema.1213">
     <title lang="en">Mothers' Instinct</title>
   </programme>
+  <programme start="20261221002500 +0100" stop="20261221025000 +0100" channel="elcinema.1213">
+    <title lang="en">In the Heights</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221181500 +0100" channel="elcinema.1213">
     <title lang="en">Sinners</title>
   </programme>
-  <programme start="20261218105000 +0100" stop="20261218114500 +0100" channel="elcinema.1216">
-    <title lang="en">Aldatmak</title>
+  <programme start="20261221181500 +0100" stop="20261221195000 +0100" channel="elcinema.1213">
+    <title lang="en">Retribution</title>
   </programme>
-  <programme start="20261218134500 +0100" stop="20261218143000 +0100" channel="elcinema.1216">
-    <title lang="en">Ala Ad El Hob</title>
+  <programme start="20261221195000 +0100" stop="20261221215500 +0100" channel="elcinema.1213">
+    <title lang="en">Judas and the Black Messiah</title>
   </programme>
-  <programme start="20261218143000 +0100" stop="20261218153000 +0100" channel="elcinema.1216">
-    <title lang="en">Ala Ad El Hob</title>
+  <programme start="20261221215500 +0100" stop="20261222002500 +0100" channel="elcinema.1213">
+    <title lang="en">Wonder Woman 1984</title>
   </programme>
   <programme start="20261219044500 +0100" stop="20261219053000 +0100" channel="elcinema.1216">
     <title lang="en">Aldatmak</title>
@@ -3497,15 +3440,6 @@
   </programme>
   <programme start="20261220105000 +0100" stop="20261220114500 +0100" channel="elcinema.1216">
     <title lang="en">Aldatmak</title>
-  </programme>
-  <programme start="20261218050000 +0100" stop="20261218090000 +0100" channel="elcinema.1217">
-    <title lang="en">Alwad syd alshaghal</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218110000 +0100" channel="elcinema.1217">
-    <title lang="en">Remember Me</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218133000 +0100" channel="elcinema.1217">
-    <title lang="en">Geziret El Sheitan</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218173000 +0100" channel="elcinema.1217">
     <title lang="en">Al-Layaly Al-dafe'a</title>
@@ -3561,32 +3495,14 @@
   <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="elcinema.1217">
     <title lang="en">Geziret El Sheitan</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1223">
-    <title lang="en">Rehlet Al-Milyoun</title>
+  <programme start="20261221000000 +0100" stop="20261221020000 +0100" channel="elcinema.1217">
+    <title lang="en">Alhanakish</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1223">
-    <title lang="en">Ithbat Nasab</title>
+  <programme start="20261221190000 +0100" stop="20261221210000 +0100" channel="elcinema.1217">
+    <title lang="en">A'z El Hbaib</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1223">
-    <title lang="en">Hadf bahr</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1223">
-    <title lang="en">Al-Sandooq Al-Aswad</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1223">
-    <title lang="en">Al-Sandooq Al-Aswad</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1223">
-    <title lang="en">Quloub</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1223">
-    <title lang="en">Quloub</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1223">
-    <title lang="en">Abu El Aroussa 3</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1223">
-    <title lang="en">Rehlet Al-Milyoun</title>
+  <programme start="20261221210000 +0100" stop="20261221230000 +0100" channel="elcinema.1217">
+    <title lang="en">Ghazl Al Banat</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1223">
     <title lang="en">Ithbat Nasab</title>
@@ -3774,32 +3690,11 @@
   <programme start="20261220170000 +0100" stop="20261220180000 +0100" channel="elcinema.1226">
     <title lang="en">Al A'ar</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1227">
-    <title lang="en">Wueud Sakhia</title>
+  <programme start="20261221000000 +0100" stop="20261221020000 +0100" channel="elcinema.1226">
+    <title lang="en">Sabah Albalad</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1227">
-    <title lang="en">Wojooh</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1227">
-    <title lang="en">Ramadan Kareem 2</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1227">
-    <title lang="en">Elet Al Malek</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1227">
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1226">
     <title lang="en">Al A'ar</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1227">
-    <title lang="en">Al Yateem</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1227">
-    <title lang="en">Wojooh</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1227">
-    <title lang="en">Wueud Sakhia</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1227">
-    <title lang="en">Ramadan Kareem 2</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1227">
     <title lang="en">Elet Al Malek</title>
@@ -3948,23 +3843,35 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1227">
     <title lang="en">Al A'ar</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1227">
+    <title lang="en">Al Yateem</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1227">
+    <title lang="en">Elet Al Malek</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1227">
+    <title lang="en">Wueud Sakhia</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1227">
     <title lang="en">Al A'ar</title>
   </programme>
-  <programme start="20261218082000 +0100" stop="20261218085100 +0100" channel="elcinema.1239">
-    <title lang="en">Esref Rüya</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1227">
+    <title lang="en">Al Yateem</title>
   </programme>
-  <programme start="20261218085100 +0100" stop="20261218092500 +0100" channel="elcinema.1239">
-    <title lang="en">Esref Rüya</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1227">
+    <title lang="en">Wojooh</title>
   </programme>
-  <programme start="20261218092500 +0100" stop="20261218100000 +0100" channel="elcinema.1239">
-    <title lang="en">Esref Rüya</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1227">
+    <title lang="en">Wueud Sakhia</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218112000 +0100" channel="elcinema.1239">
-    <title lang="en">Kalam Al Nas</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1227">
+    <title lang="en">Ramadan Kareem 2</title>
   </programme>
-  <programme start="20261218115500 +0100" stop="20261218140000 +0100" channel="elcinema.1239">
-    <title lang="en">Masrah Masr</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1227">
+    <title lang="en">Elet Al Malek</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1227">
+    <title lang="en">Al A'ar</title>
   </programme>
   <programme start="20261218140000 +0100" stop="20261218163000 +0100" channel="elcinema.1239">
     <title lang="en">Alhikaya mae Amr Adib</title>
@@ -4043,45 +3950,6 @@
   </programme>
   <programme start="20261220223800 +0100" stop="20261220232000 +0100" channel="elcinema.1239">
     <title lang="en">Parineetii</title>
-  </programme>
-  <programme start="20261218063000 +0100" stop="20261218070000 +0100" channel="elcinema.1241">
-    <title lang="en">Jamie's Got Tentacles</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218083000 +0100" channel="elcinema.1241">
-    <title lang="en">Pac-Man and the Ghostly Adventures</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218090000 +0100" channel="elcinema.1241">
-    <title lang="en">Pirate Academy</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218093000 +0100" channel="elcinema.1241">
-    <title lang="en">Jonny Jetboy</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218100000 +0100" channel="elcinema.1241">
-    <title lang="en">Bugsbot Ignition</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218103000 +0100" channel="elcinema.1241">
-    <title lang="en">Space Nova</title>
-  </programme>
-  <programme start="20261218103000 +0100" stop="20261218110000 +0100" channel="elcinema.1241">
-    <title lang="en">100% Wolf: Legend of the Moonstone</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218130000 +0100" channel="elcinema.1241">
-    <title lang="en">Charlie and the Chocolate Factory</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218133000 +0100" channel="elcinema.1241">
-    <title lang="en">L'Agent Jean: comment sauver le monde en 90 secondes</title>
-  </programme>
-  <programme start="20261218133000 +0100" stop="20261218140000 +0100" channel="elcinema.1241">
-    <title lang="en">Maya the Bee</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218143000 +0100" channel="elcinema.1241">
-    <title lang="en">Jamie's Got Tentacles</title>
-  </programme>
-  <programme start="20261218143000 +0100" stop="20261218150000 +0100" channel="elcinema.1241">
-    <title lang="en">Yu-Gi-Oh! Sevens</title>
-  </programme>
-  <programme start="20261218150000 +0100" stop="20261218153000 +0100" channel="elcinema.1241">
-    <title lang="en">100% Wolf: Legend of the Moonstone</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218160000 +0100" channel="elcinema.1241">
     <title lang="en">Die Wilden Kerle</title>
@@ -4284,18 +4152,6 @@
   <programme start="20261220223000 +0100" stop="20261220230000 +0100" channel="elcinema.1241">
     <title lang="en">Jamie's Got Tentacles</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218080000 +0100" channel="elcinema.1242">
-    <title lang="en">We Bare Bears S1</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218100000 +0100" channel="elcinema.1242">
-    <title lang="en">Ben 10</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218120000 +0100" channel="elcinema.1242">
-    <title lang="en">Roll No. 21</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218140000 +0100" channel="elcinema.1242">
-    <title lang="en">The Powerpuff Girls</title>
-  </programme>
   <programme start="20261218140000 +0100" stop="20261218160000 +0100" channel="elcinema.1242">
     <title lang="en">The Tom and Jerry Show S5</title>
   </programme>
@@ -4416,18 +4272,6 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1242">
     <title lang="en">The Powerpuff Girls</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1246">
-    <title lang="en">Majnoon Fiki</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218104500 +0100" channel="elcinema.1246">
-    <title lang="en">Win Kenti 1</title>
-  </programme>
-  <programme start="20261218104500 +0100" stop="20261218114500 +0100" channel="elcinema.1246">
-    <title lang="en">Ala Safeeh Sakhin</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218133000 +0100" channel="elcinema.1246">
-    <title lang="en">Aser</title>
-  </programme>
   <programme start="20261218230000 +0100" stop="20261219000000 +0100" channel="elcinema.1246">
     <title lang="en">Ala Safeeh Sakhin</title>
   </programme>
@@ -4452,17 +4296,8 @@
   <programme start="20261220222000 +0100" stop="20261220230000 +0100" channel="elcinema.1246">
     <title lang="en">Wa Ashraqat El Shams</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1252">
-    <title lang="en">El Tawoos</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218110000 +0100" channel="elcinema.1252">
-    <title lang="en">Al Nas Al Hulwa</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1252">
-    <title lang="en">El Tawoos</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1252">
-    <title lang="en">Kalabsh</title>
+  <programme start="20261221222000 +0100" stop="20261221230000 +0100" channel="elcinema.1246">
+    <title lang="en">Wa Ashraqat El Shams</title>
   </programme>
   <programme start="20261219010000 +0100" stop="20261219030000 +0100" channel="elcinema.1252">
     <title lang="en">Al Nas Al Hulwa</title>
@@ -4527,62 +4362,20 @@
   <programme start="20261220203700 +0100" stop="20261220220000 +0100" channel="elcinema.1252">
     <title lang="en">El Tawoos</title>
   </programme>
-  <programme start="20261218064000 +0100" stop="20261218070500 +0100" channel="elcinema.1257">
-    <title lang="en">2 Broke Girls</title>
+  <programme start="20261221010000 +0100" stop="20261221030000 +0100" channel="elcinema.1252">
+    <title lang="en">Al Nas Al Hulwa</title>
   </programme>
-  <programme start="20261218070500 +0100" stop="20261218073000 +0100" channel="elcinema.1257">
-    <title lang="en">2 Broke Girls</title>
+  <programme start="20261221183000 +0100" stop="20261221190000 +0100" channel="elcinema.1252">
+    <title lang="en">Hebr Sery</title>
   </programme>
-  <programme start="20261218073000 +0100" stop="20261218080000 +0100" channel="elcinema.1257">
-    <title lang="en">Divorce S3</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1252">
+    <title lang="en">Esteefa</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218082500 +0100" channel="elcinema.1257">
-    <title lang="en">The Big Bang Theory S3</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1252">
+    <title lang="en">El Tawoos</title>
   </programme>
-  <programme start="20261218082500 +0100" stop="20261218084500 +0100" channel="elcinema.1257">
-    <title lang="en">The Big Bang Theory S3</title>
-  </programme>
-  <programme start="20261218084500 +0100" stop="20261218091500 +0100" channel="elcinema.1257">
-    <title lang="en">The Big Bang Theory S3</title>
-  </programme>
-  <programme start="20261218091500 +0100" stop="20261218094500 +0100" channel="elcinema.1257">
-    <title lang="en">2 Broke Girls</title>
-  </programme>
-  <programme start="20261218094500 +0100" stop="20261218100500 +0100" channel="elcinema.1257">
-    <title lang="en">2 Broke Girls</title>
-  </programme>
-  <programme start="20261218100500 +0100" stop="20261218103000 +0100" channel="elcinema.1257">
-    <title lang="en">Friends S8</title>
-  </programme>
-  <programme start="20261218103000 +0100" stop="20261218105000 +0100" channel="elcinema.1257">
-    <title lang="en">Friends S8</title>
-  </programme>
-  <programme start="20261218105000 +0100" stop="20261218111500 +0100" channel="elcinema.1257">
-    <title lang="en">Friends S8</title>
-  </programme>
-  <programme start="20261218111500 +0100" stop="20261218120000 +0100" channel="elcinema.1257">
-    <title lang="en">Based on a True Story</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1257">
-    <title lang="en">Georgie &amp; Mandy's First Marriage S3</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218130000 +0100" channel="elcinema.1257">
-    <title lang="en">Californication S7</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1257">
-    <title lang="en">The Regime</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218142000 +0100" channel="elcinema.1257">
-    <title lang="en">The Big Bang Theory S3</title>
-  </programme>
-  <programme start="20261218142000 +0100" stop="20261218144500 +0100" channel="elcinema.1257">
-    <title lang="en">The Big Bang Theory S3</title>
-  </programme>
-  <programme start="20261218144500 +0100" stop="20261218151000 +0100" channel="elcinema.1257">
-    <title lang="en">The Big Bang Theory S3</title>
-  </programme>
-  <programme start="20261218151000 +0100" stop="20261218154500 +0100" channel="elcinema.1257">
-    <title lang="en">Californication S7</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1252">
+    <title lang="en">Kalabsh</title>
   </programme>
   <programme start="20261218154500 +0100" stop="20261218164500 +0100" channel="elcinema.1257">
     <title lang="en">The Regime</title>
@@ -4908,20 +4701,59 @@
   <programme start="20261220225500 +0100" stop="20261220232000 +0100" channel="elcinema.1257">
     <title lang="en">The Big Bang Theory S3</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261220232500 +0100" channel="elcinema.1257">
+    <title lang="en">2 Broke Girls</title>
+  </programme>
+  <programme start="20261220232500 +0100" stop="20261220235500 +0100" channel="elcinema.1257">
+    <title lang="en">Friends S8</title>
+  </programme>
+  <programme start="20261220235500 +0100" stop="20261221002000 +0100" channel="elcinema.1257">
+    <title lang="en">Friends S8</title>
+  </programme>
+  <programme start="20261221002000 +0100" stop="20261221004500 +0100" channel="elcinema.1257">
+    <title lang="en">Friends S8</title>
+  </programme>
+  <programme start="20261221004500 +0100" stop="20261221014000 +0100" channel="elcinema.1257">
+    <title lang="en">The Rehearsal S2</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221165000 +0100" channel="elcinema.1257">
     <title lang="en">The Righteous Gemstones S2</title>
   </programme>
-  <programme start="20261218053000 +0100" stop="20261218080500 +0100" channel="elcinema.1259">
-    <title lang="en">Baaghi: A Rebel for Love</title>
+  <programme start="20261221165000 +0100" stop="20261221180000 +0100" channel="elcinema.1257">
+    <title lang="en">Yvonne Orji: A Whole Me</title>
   </programme>
-  <programme start="20261218080500 +0100" stop="20261218102500 +0100" channel="elcinema.1259">
-    <title lang="en">Bhoothnath</title>
+  <programme start="20261221180000 +0100" stop="20261221182500 +0100" channel="elcinema.1257">
+    <title lang="en">The Big Bang Theory S3</title>
   </programme>
-  <programme start="20261218102500 +0100" stop="20261218130500 +0100" channel="elcinema.1259">
-    <title lang="en">Super 30</title>
+  <programme start="20261221182500 +0100" stop="20261221184500 +0100" channel="elcinema.1257">
+    <title lang="en">The Big Bang Theory S3</title>
   </programme>
-  <programme start="20261218130500 +0100" stop="20261218152000 +0100" channel="elcinema.1259">
-    <title lang="en">Dil Juunglee</title>
+  <programme start="20261221184500 +0100" stop="20261221191500 +0100" channel="elcinema.1257">
+    <title lang="en">The Big Bang Theory S3</title>
+  </programme>
+  <programme start="20261221191500 +0100" stop="20261221194000 +0100" channel="elcinema.1257">
+    <title lang="en">2 Broke Girls</title>
+  </programme>
+  <programme start="20261221194000 +0100" stop="20261221200500 +0100" channel="elcinema.1257">
+    <title lang="en">Friends S8</title>
+  </programme>
+  <programme start="20261221200500 +0100" stop="20261221203000 +0100" channel="elcinema.1257">
+    <title lang="en">Friends S8</title>
+  </programme>
+  <programme start="20261221203000 +0100" stop="20261221205500 +0100" channel="elcinema.1257">
+    <title lang="en">Friends S8</title>
+  </programme>
+  <programme start="20261221205500 +0100" stop="20261221215500 +0100" channel="elcinema.1257">
+    <title lang="en">The Rehearsal S2</title>
+  </programme>
+  <programme start="20261221215500 +0100" stop="20261221222000 +0100" channel="elcinema.1257">
+    <title lang="en">The Big Bang Theory S3</title>
+  </programme>
+  <programme start="20261221222000 +0100" stop="20261221224500 +0100" channel="elcinema.1257">
+    <title lang="en">The Big Bang Theory S3</title>
+  </programme>
+  <programme start="20261221224500 +0100" stop="20261221230000 +0100" channel="elcinema.1257">
+    <title lang="en">The Big Bang Theory S3</title>
   </programme>
   <programme start="20261218152000 +0100" stop="20261218174500 +0100" channel="elcinema.1259">
     <title lang="en">Article 15</title>
@@ -5061,11 +4893,32 @@
   <programme start="20261220223000 +0100" stop="20261220233000 +0100" channel="elcinema.1259">
     <title lang="en">Dar-e-Nijaat</title>
   </programme>
+  <programme start="20261220233000 +0100" stop="20261221001500 +0100" channel="elcinema.1259">
+    <title lang="en">Parineetii</title>
+  </programme>
+  <programme start="20261221001500 +0100" stop="20261221010000 +0100" channel="elcinema.1259">
+    <title lang="en">Parineetii</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221015500 +0100" channel="elcinema.1259">
+    <title lang="en">Mannat: Harr Khushi Paane Ki</title>
+  </programme>
   <programme start="20261221162000 +0100" stop="20261221170500 +0100" channel="elcinema.1259">
     <title lang="en">Parineetii</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1261">
-    <title lang="en">Sahranin</title>
+  <programme start="20261221170500 +0100" stop="20261221175000 +0100" channel="elcinema.1259">
+    <title lang="en">Parineetii</title>
+  </programme>
+  <programme start="20261221175000 +0100" stop="20261221184000 +0100" channel="elcinema.1259">
+    <title lang="en">Mannat: Harr Khushi Paane Ki</title>
+  </programme>
+  <programme start="20261221184000 +0100" stop="20261221191500 +0100" channel="elcinema.1259">
+    <title lang="en">Seher Hone Ko Hai</title>
+  </programme>
+  <programme start="20261221191500 +0100" stop="20261221210000 +0100" channel="elcinema.1259">
+    <title lang="en">Finding Fanny</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221233000 +0100" channel="elcinema.1259">
+    <title lang="en">Baaghi 2</title>
   </programme>
   <programme start="20261219070000 +0100" stop="20261219080000 +0100" channel="elcinema.1261">
     <title lang="en">Sahranin</title>
@@ -5166,26 +5019,35 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1261">
     <title lang="en">Kyunki... Saas Maa Bahu Beti Hoti Hai</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1261">
+    <title lang="en">Lawless Love</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1261">
+    <title lang="en">Lakshmi's Lucky Destiny</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1261">
+    <title lang="en">El Ansaa Farah 1</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1261">
     <title lang="en">Lawless Love</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1264">
-    <title lang="en">Hayya Al Rouh</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1261">
+    <title lang="en">Lakshmi's Lucky Destiny</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1264">
-    <title lang="en">Welad El Shams</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1261">
+    <title lang="en">El Ansaa Farah 1</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1264">
-    <title lang="en">Theeab Habbab Al Reeh</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1261">
+    <title lang="en">Lunch Box</title>
   </programme>
-  <programme start="20261218113000 +0100" stop="20261218121500 +0100" channel="elcinema.1264">
-    <title lang="en">Zemen el Barghout</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1261">
+    <title lang="en">Jamai No. 1</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1264">
-    <title lang="en">Qalam Rasas</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1261">
+    <title lang="en">Aisi Deewangi Dekhi Nahi Kahi</title>
   </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1264">
-    <title lang="en">Souq El Kanto</title>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1261">
+    <title lang="en">Kyunki... Saas Maa Bahu Beti Hoti Hai</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1264">
     <title lang="en">Welad El Shams</title>
@@ -5298,8 +5160,32 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1264">
     <title lang="en">Korsy Al-Zaeem</title>
   </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1264">
+    <title lang="en">Souq El Kanto</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1264">
+    <title lang="en">Theeab Habbab Al Reeh</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1264">
     <title lang="en">Hayya Al Rouh</title>
+  </programme>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1264">
+    <title lang="en">Korsy Al-Zaeem</title>
+  </programme>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1264">
+    <title lang="en">Qalam Rasas</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1264">
+    <title lang="en">Theeab Habbab Al Reeh</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1264">
+    <title lang="en">Zolm El Mastaba</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1264">
+    <title lang="en">Hayya Al Rouh</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1264">
+    <title lang="en">Korsy Al-Zaeem</title>
   </programme>
   <programme start="20261219020000 +0100" stop="20261219030000 +0100" channel="elcinema.1269">
     <title lang="en">Sabah Al Sharqiya</title>
@@ -5349,35 +5235,23 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1269">
     <title lang="en">Sabah Al Sharqiya</title>
   </programme>
+  <programme start="20261221000000 +0100" stop="20261221003000 +0100" channel="elcinema.1269">
+    <title lang="en">Donya Tanya</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1269">
+    <title lang="en">Moqabala M'aa Al-Sayed Adam</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221163000 +0100" channel="elcinema.1269">
     <title lang="en">Kamamat Watan 2</title>
   </programme>
-  <programme start="20261218062500 +0100" stop="20261218070500 +0100" channel="elcinema.1278">
-    <title lang="en">Ana we Baba we Mama 2</title>
+  <programme start="20261221170000 +0100" stop="20261221183000 +0100" channel="elcinema.1269">
+    <title lang="en">Donya Tanya</title>
   </programme>
-  <programme start="20261218083500 +0100" stop="20261218092200 +0100" channel="elcinema.1278">
-    <title lang="en">Al Thaman</title>
+  <programme start="20261221183000 +0100" stop="20261221190000 +0100" channel="elcinema.1269">
+    <title lang="en">Moqabala M'aa Al-Sayed Adam</title>
   </programme>
-  <programme start="20261218092200 +0100" stop="20261218101100 +0100" channel="elcinema.1278">
-    <title lang="en">Al Thaman</title>
-  </programme>
-  <programme start="20261218101100 +0100" stop="20261218111500 +0100" channel="elcinema.1278">
-    <title lang="en">Al Thaman</title>
-  </programme>
-  <programme start="20261218111500 +0100" stop="20261218115700 +0100" channel="elcinema.1278">
-    <title lang="en">Katha Ankahee</title>
-  </programme>
-  <programme start="20261218115700 +0100" stop="20261218123800 +0100" channel="elcinema.1278">
-    <title lang="en">Katha Ankahee</title>
-  </programme>
-  <programme start="20261218123800 +0100" stop="20261218131900 +0100" channel="elcinema.1278">
-    <title lang="en">Katha Ankahee</title>
-  </programme>
-  <programme start="20261218131900 +0100" stop="20261218142000 +0100" channel="elcinema.1278">
-    <title lang="en">Katha Ankahee</title>
-  </programme>
-  <programme start="20261218142000 +0100" stop="20261218150000 +0100" channel="elcinema.1278">
-    <title lang="en">Ana we Baba we Mama 2</title>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1269">
+    <title lang="en">Sabah Al Sharqiya</title>
   </programme>
   <programme start="20261219000500 +0100" stop="20261219005300 +0100" channel="elcinema.1278">
     <title lang="en">Al Thaman</title>
@@ -5481,9 +5355,6 @@
   <programme start="20261220225700 +0100" stop="20261220231500 +0100" channel="elcinema.1278">
     <title lang="en">Ana we Baba we Mama 2</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1280">
-    <title lang="en">Samarkand</title>
-  </programme>
   <programme start="20261219041000 +0100" stop="20261219050000 +0100" channel="elcinema.1280">
     <title lang="en">Bayt El Shedda</title>
   </programme>
@@ -5501,6 +5372,9 @@
   </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1280">
     <title lang="en">Samarkand</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1280">
+    <title lang="en">Bayt El Shedda</title>
   </programme>
   <programme start="20261218233000 +0100" stop="20261219000000 +0100" channel="elcinema.1283">
     <title lang="en">Ahla Al Kalam</title>
@@ -5525,21 +5399,6 @@
   </programme>
   <programme start="20261220150000 +0100" stop="20261220153000 +0100" channel="elcinema.1283">
     <title lang="en">Darb Al Khataya</title>
-  </programme>
-  <programme start="20261218050000 +0100" stop="20261218070000 +0100" channel="elcinema.1289">
-    <title lang="en">El-Hareth</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218090000 +0100" channel="elcinema.1289">
-    <title lang="en">El Anessa Hanafy</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218110000 +0100" channel="elcinema.1289">
-    <title lang="en">Jari alwuhush</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218130000 +0100" channel="elcinema.1289">
-    <title lang="en">Tamasih Elnil</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218150000 +0100" channel="elcinema.1289">
-    <title lang="en">X Large</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218170000 +0100" channel="elcinema.1289">
     <title lang="en">Hareem Karim</title>
@@ -5613,14 +5472,20 @@
   <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="elcinema.1289">
     <title lang="en">X Large</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1290">
-    <title lang="en">Al-Kabir Awy 7</title>
+  <programme start="20261220230000 +0100" stop="20261221010000 +0100" channel="elcinema.1289">
+    <title lang="en">El Feel El Azraq 2</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1290">
-    <title lang="en">Laealahum Yafqahun</title>
+  <programme start="20261221010000 +0100" stop="20261221030000 +0100" channel="elcinema.1289">
+    <title lang="en">Alf Mabrouk</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1290">
-    <title lang="en">Etnen Gherna</title>
+  <programme start="20261221170000 +0100" stop="20261221190000 +0100" channel="elcinema.1289">
+    <title lang="en">Al-Insan Yaaish Mara Waheda</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221210000 +0100" channel="elcinema.1289">
+    <title lang="en">Al-Alamy</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221230000 +0100" channel="elcinema.1289">
+    <title lang="en">Khat Dam</title>
   </programme>
   <programme start="20261219060000 +0100" stop="20261219070000 +0100" channel="elcinema.1290">
     <title lang="en">Al-Kabir Awy 7</title>
@@ -5678,30 +5543,6 @@
   </programme>
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1290">
     <title lang="en">Al-Kabir Awy 7</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1292">
-    <title lang="en">Bayt El Refaei</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1292">
-    <title lang="en">6 Shohour</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218100000 +0100" channel="elcinema.1292">
-    <title lang="en">6 Shohour</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1292">
-    <title lang="en">Sharbat Loaz</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1292">
-    <title lang="en">Yawmiat Wanis 2</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1292">
-    <title lang="en">El Qahera: Kabul</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1292">
-    <title lang="en">Bayt El Refaei</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1292">
-    <title lang="en">Etnen Gherna</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218170000 +0100" channel="elcinema.1292">
     <title lang="en">Etnen Gherna</title>
@@ -5832,21 +5673,6 @@
   <programme start="20261220210000 +0100" stop="20261220220000 +0100" channel="elcinema.1292">
     <title lang="en">Sharbat Loaz</title>
   </programme>
-  <programme start="20261218081500 +0100" stop="20261218084500 +0100" channel="elcinema.1296">
-    <title lang="en">My Name is Melek</title>
-  </programme>
-  <programme start="20261218084500 +0100" stop="20261218094500 +0100" channel="elcinema.1296">
-    <title lang="en">Forbidden Apple</title>
-  </programme>
-  <programme start="20261218094500 +0100" stop="20261218104500 +0100" channel="elcinema.1296">
-    <title lang="en">The Girls' Mother</title>
-  </programme>
-  <programme start="20261218104500 +0100" stop="20261218114500 +0100" channel="elcinema.1296">
-    <title lang="en">Different Lives</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218133000 +0100" channel="elcinema.1296">
-    <title lang="en">Cranberry Sorbet</title>
-  </programme>
   <programme start="20261218152000 +0100" stop="20261218160000 +0100" channel="elcinema.1296">
     <title lang="en">Different Lives</title>
   </programme>
@@ -5864,18 +5690,6 @@
   </programme>
   <programme start="20261220104500 +0100" stop="20261220114500 +0100" channel="elcinema.1296">
     <title lang="en">Different Lives</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1297">
-    <title lang="en">Fath Al Andalus</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1297">
-    <title lang="en">Harbana Menha</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1297">
-    <title lang="en">Baed Al Nihaya</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1297">
-    <title lang="en">Hakim Basha</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219000000 +0100" channel="elcinema.1297">
     <title lang="en">Hakim Basha</title>
@@ -5943,8 +5757,29 @@
   <programme start="20261220200000 +0100" stop="20261220210000 +0100" channel="elcinema.1297">
     <title lang="en">Harbana Menha</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1297">
+    <title lang="en">Hakim Basha</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1297">
+    <title lang="en">Baed Al Nihaya</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1297">
+    <title lang="en">Fath Al Andalus</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1297">
     <title lang="en">Fath Al Andalus</title>
+  </programme>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1297">
+    <title lang="en">Jana Tasaeud Al Minasa</title>
+  </programme>
+  <programme start="20261221180000 +0100" stop="20261221183000 +0100" channel="elcinema.1297">
+    <title lang="en">Baed Al Nihaya</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1297">
+    <title lang="en">Harbana Menha</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1297">
+    <title lang="en">Zuqaq El Jinn</title>
   </programme>
   <programme start="20261219100000 +0100" stop="20261219103000 +0100" channel="elcinema.1298">
     <title lang="en">Sayd El Akareb</title>
@@ -5964,18 +5799,6 @@
   <programme start="20261220160000 +0100" stop="20261220170000 +0100" channel="elcinema.1298">
     <title lang="en">The Best Thing</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218073000 +0100" channel="elcinema.1299">
-    <title lang="en">Hakaya almaraya</title>
-  </programme>
-  <programme start="20261218073000 +0100" stop="20261218083000 +0100" channel="elcinema.1299">
-    <title lang="en">Hakaya almaraya</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218093000 +0100" channel="elcinema.1299">
-    <title lang="en">Hakaya almaraya</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218103000 +0100" channel="elcinema.1299">
-    <title lang="en">Hakaya almaraya</title>
-  </programme>
   <programme start="20261220043000 +0100" stop="20261220053000 +0100" channel="elcinema.1299">
     <title lang="en">Aghmed Aynayk</title>
   </programme>
@@ -5990,12 +5813,6 @@
   </programme>
   <programme start="20261220143000 +0100" stop="20261220153000 +0100" channel="elcinema.1299">
     <title lang="en">Welad Sultan</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218100000 +0100" channel="elcinema.1301">
-    <title lang="en">Taer Aljanub</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1301">
-    <title lang="en">Spiky</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218160000 +0100" channel="elcinema.1301">
     <title lang="en">Spiky</title>
@@ -6024,20 +5841,23 @@
   <programme start="20261220133000 +0100" stop="20261220143000 +0100" channel="elcinema.1301">
     <title lang="en">Taer Aljanub</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1302">
-    <title lang="en">Rouge Eswed</title>
+  <programme start="20261220235000 +0100" stop="20261221004000 +0100" channel="elcinema.1301">
+    <title lang="en">Madi Ya Madi 1</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1302">
-    <title lang="en">Sumum Al Qayz</title>
+  <programme start="20261221004000 +0100" stop="20261221012000 +0100" channel="elcinema.1301">
+    <title lang="en">Al Rehan</title>
   </programme>
-  <programme start="20261218083000 +0100" stop="20261218090000 +0100" channel="elcinema.1302">
-    <title lang="en">Athena</title>
+  <programme start="20261221012000 +0100" stop="20261221020000 +0100" channel="elcinema.1301">
+    <title lang="en">Taer Aljanub</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1302">
-    <title lang="en">Thalatheen Halaqa</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1301">
+    <title lang="en">Al Rehan</title>
   </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1302">
-    <title lang="en">Thalatheen Halaqa</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1301">
+    <title lang="en">Bi Kams Arwah</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1301">
+    <title lang="en">Taer Aljanub</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219000000 +0100" channel="elcinema.1302">
     <title lang="en">Rouge Eswed</title>
@@ -6095,24 +5915,6 @@
   </programme>
   <programme start="20261220190000 +0100" stop="20261220200000 +0100" channel="elcinema.1302">
     <title lang="en">Thalatheen Halaqa</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218104500 +0100" channel="elcinema.1304">
-    <title lang="en">Cranberry Sorbet</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218120000 +0100" channel="elcinema.1304">
-    <title lang="en">My Home My Destiny</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1304">
-    <title lang="en">Meryem</title>
-  </programme>
-  <programme start="20261218132000 +0100" stop="20261218140000 +0100" channel="elcinema.1304">
-    <title lang="en">Nasibaty Al-Aziza 6</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218144500 +0100" channel="elcinema.1304">
-    <title lang="en">Cranberry Sorbet</title>
-  </programme>
-  <programme start="20261218144500 +0100" stop="20261218153000 +0100" channel="elcinema.1304">
-    <title lang="en">My Home My Destiny</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261218234000 +0100" channel="elcinema.1304">
     <title lang="en">Meryem</title>
@@ -6180,47 +5982,23 @@
   <programme start="20261220203000 +0100" stop="20261220210000 +0100" channel="elcinema.1304">
     <title lang="en">Meryem</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261220234000 +0100" channel="elcinema.1304">
+    <title lang="en">Meryem</title>
+  </programme>
+  <programme start="20261220235000 +0100" stop="20261221003000 +0100" channel="elcinema.1304">
+    <title lang="en">My Home My Destiny</title>
+  </programme>
   <programme start="20261221161500 +0100" stop="20261221164500 +0100" channel="elcinema.1304">
     <title lang="en">My Home My Destiny</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218082000 +0100" channel="elcinema.1306">
-    <title lang="en">The Wonderful Wizard of Oz</title>
-  </programme>
-  <programme start="20261218082000 +0100" stop="20261218090000 +0100" channel="elcinema.1306">
-    <title lang="en">The Tom and Jerry Show</title>
+  <programme start="20261221203000 +0100" stop="20261221210000 +0100" channel="elcinema.1304">
+    <title lang="en">Meryem</title>
   </programme>
   <programme start="20261219080000 +0100" stop="20261219082000 +0100" channel="elcinema.1306">
     <title lang="en">The Wonderful Wizard of Oz</title>
   </programme>
   <programme start="20261219082000 +0100" stop="20261219090000 +0100" channel="elcinema.1306">
     <title lang="en">The Tom and Jerry Show</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1309">
-    <title lang="en">Ala Ad El Hob</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1309">
-    <title lang="en">Zamanin Kapilari</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1309">
-    <title lang="en">Fi Lahza</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1309">
-    <title lang="en">Binayet Hab El Reh</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1309">
-    <title lang="en">Al Massar</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1309">
-    <title lang="en">Nazret Hob</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1309">
-    <title lang="en">Ala Ad El Hob</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1309">
-    <title lang="en">Zamanin Kapilari</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1309">
-    <title lang="en">Fi Lahza</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1309">
     <title lang="en">Ala Ad El Hob</title>
@@ -6369,17 +6147,35 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1309">
     <title lang="en">Awlad Al-Rai</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1309">
+    <title lang="en">Nazret Hob</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1309">
+    <title lang="en">Ala Ad El Hob</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1309">
+    <title lang="en">Zamanin Kapilari</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1309">
     <title lang="en">Al Massar</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218070000 +0100" channel="elcinema.1312">
-    <title lang="en">Al Wajh Al Akhar</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1309">
+    <title lang="en">Nazret Hob</title>
   </programme>
-  <programme start="20261218111000 +0100" stop="20261218113000 +0100" channel="elcinema.1312">
-    <title lang="en">Qahwa Nes Nes</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1309">
+    <title lang="en">Ala Ad El Hob</title>
   </programme>
-  <programme start="20261218115000 +0100" stop="20261218122000 +0100" channel="elcinema.1312">
-    <title lang="en">Moumou Ainya</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1309">
+    <title lang="en">Zamanin Kapilari</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1309">
+    <title lang="en">Fi Lahza</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1309">
+    <title lang="en">Binayet Hab El Reh</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1309">
+    <title lang="en">Al Massar</title>
   </programme>
   <programme start="20261219025500 +0100" stop="20261219035000 +0100" channel="elcinema.1312">
     <title lang="en">Dounia Douara</title>
@@ -6432,8 +6228,14 @@
   <programme start="20261220190000 +0100" stop="20261220200000 +0100" channel="elcinema.1312">
     <title lang="en">Dounia Douara</title>
   </programme>
-  <programme start="20261218140500 +0100" stop="20261218150000 +0100" channel="elcinema.1314">
-    <title lang="en">Hob Omry</title>
+  <programme start="20261221171000 +0100" stop="20261221174000 +0100" channel="elcinema.1312">
+    <title lang="en">Al Wajh Al Akhar</title>
+  </programme>
+  <programme start="20261221174000 +0100" stop="20261221175500 +0100" channel="elcinema.1312">
+    <title lang="en">Qahwa Nes Nes</title>
+  </programme>
+  <programme start="20261221195000 +0100" stop="20261221205000 +0100" channel="elcinema.1312">
+    <title lang="en">Dounia Douara</title>
   </programme>
   <programme start="20261219070000 +0100" stop="20261219080000 +0100" channel="elcinema.1314">
     <title lang="en">El Haneen Ella El Rimal</title>
@@ -6471,12 +6273,6 @@
   <programme start="20261220190000 +0100" stop="20261220200000 +0100" channel="elcinema.1314">
     <title lang="en">El Haneen Ella El Rimal</title>
   </programme>
-  <programme start="20261218113000 +0100" stop="20261218130000 +0100" channel="elcinema.1315">
-    <title lang="en">Deep in Love</title>
-  </programme>
-  <programme start="20261218142000 +0100" stop="20261218153000 +0100" channel="elcinema.1315">
-    <title lang="en">El Mirage</title>
-  </programme>
   <programme start="20261219081500 +0100" stop="20261219091000 +0100" channel="elcinema.1315">
     <title lang="en">Different Lives</title>
   </programme>
@@ -6501,17 +6297,8 @@
   <programme start="20261220163000 +0100" stop="20261220173000 +0100" channel="elcinema.1315">
     <title lang="en">Different Lives</title>
   </programme>
-  <programme start="20261218075000 +0100" stop="20261218083000 +0100" channel="elcinema.1317">
-    <title lang="en">Min Kothr Hobbi Lak</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218101500 +0100" channel="elcinema.1317">
-    <title lang="en">Al Yateem</title>
-  </programme>
-  <programme start="20261218133000 +0100" stop="20261218140000 +0100" channel="elcinema.1317">
-    <title lang="en">Nazar Ainy</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218141000 +0100" channel="elcinema.1317">
-    <title lang="en">Nazar Ainy</title>
+  <programme start="20261221163000 +0100" stop="20261221173000 +0100" channel="elcinema.1315">
+    <title lang="en">Different Lives</title>
   </programme>
   <programme start="20261219013000 +0100" stop="20261219021500 +0100" channel="elcinema.1317">
     <title lang="en">Nazar Ainy</title>
@@ -6573,17 +6360,14 @@
   <programme start="20261221162000 +0100" stop="20261221170000 +0100" channel="elcinema.1317">
     <title lang="en">Min Kothr Hobbi Lak</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218080000 +0100" channel="elcinema.1322">
-    <title lang="en">Materialists</title>
+  <programme start="20261221175000 +0100" stop="20261221183000 +0100" channel="elcinema.1317">
+    <title lang="en">Al Yateem</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218094500 +0100" channel="elcinema.1322">
-    <title lang="en">The Bad Guys 2</title>
+  <programme start="20261221212000 +0100" stop="20261221220000 +0100" channel="elcinema.1317">
+    <title lang="en">Min Kothr Hobbi Lak</title>
   </programme>
-  <programme start="20261218094500 +0100" stop="20261218120000 +0100" channel="elcinema.1322">
-    <title lang="en">Queen of the Ring</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218141500 +0100" channel="elcinema.1322">
-    <title lang="en">Downton Abbey: The Grand Finale</title>
+  <programme start="20261221224500 +0100" stop="20261221232500 +0100" channel="elcinema.1317">
+    <title lang="en">Al Yateem</title>
   </programme>
   <programme start="20261218141500 +0100" stop="20261218161500 +0100" channel="elcinema.1322">
     <title lang="en">M3GAN 2.0</title>
@@ -6666,21 +6450,6 @@
   <programme start="20261220223000 +0100" stop="20261221001500 +0100" channel="elcinema.1322">
     <title lang="en">East of Wall</title>
   </programme>
-  <programme start="20261218053200 +0100" stop="20261218071500 +0100" channel="elcinema.1323">
-    <title lang="en">The Price of Money: A Largo Winch Adventure</title>
-  </programme>
-  <programme start="20261218071500 +0100" stop="20261218091500 +0100" channel="elcinema.1323">
-    <title lang="en">The Gambler</title>
-  </programme>
-  <programme start="20261218091500 +0100" stop="20261218111500 +0100" channel="elcinema.1323">
-    <title lang="en">Jurassic World</title>
-  </programme>
-  <programme start="20261218111500 +0100" stop="20261218130000 +0100" channel="elcinema.1323">
-    <title lang="en">The Other Guys</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218143000 +0100" channel="elcinema.1323">
-    <title lang="en">Red Eye</title>
-  </programme>
   <programme start="20261218143000 +0100" stop="20261218163000 +0100" channel="elcinema.1323">
     <title lang="en">War of the Worlds</title>
   </programme>
@@ -6759,21 +6528,6 @@
   <programme start="20261220214500 +0100" stop="20261220231500 +0100" channel="elcinema.1323">
     <title lang="en">Khamsa - The Well of Oblivion</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218083000 +0100" channel="elcinema.1324">
-    <title lang="en">Downton Abbey</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218103000 +0100" channel="elcinema.1324">
-    <title lang="en">A Man Called Otto</title>
-  </programme>
-  <programme start="20261218103000 +0100" stop="20261218123000 +0100" channel="elcinema.1324">
-    <title lang="en">The Undesirables</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218140000 +0100" channel="elcinema.1324">
-    <title lang="en">Rodeo Christmas Romance</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218154500 +0100" channel="elcinema.1324">
-    <title lang="en">Anselm</title>
-  </programme>
   <programme start="20261218154500 +0100" stop="20261218183000 +0100" channel="elcinema.1324">
     <title lang="en">Once Upon a Time in Hollywood</title>
   </programme>
@@ -6851,21 +6605,6 @@
   </programme>
   <programme start="20261220211500 +0100" stop="20261220231500 +0100" channel="elcinema.1324">
     <title lang="en">Dancing Pina</title>
-  </programme>
-  <programme start="20261218062900 +0100" stop="20261218080000 +0100" channel="elcinema.1325">
-    <title lang="en">The SpongeBob Movie: Search for Squarepants</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218095000 +0100" channel="elcinema.1325">
-    <title lang="en">The Next Karate Kid</title>
-  </programme>
-  <programme start="20261218095000 +0100" stop="20261218113000 +0100" channel="elcinema.1325">
-    <title lang="en">Matilda</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218131400 +0100" channel="elcinema.1325">
-    <title lang="en">My Girl 2</title>
-  </programme>
-  <programme start="20261218131400 +0100" stop="20261218153000 +0100" channel="elcinema.1325">
-    <title lang="en">The Karate Kid</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218171500 +0100" channel="elcinema.1325">
     <title lang="en">Goosebumps</title>
@@ -6950,39 +6689,6 @@
   </programme>
   <programme start="20261220214500 +0100" stop="20261220234500 +0100" channel="elcinema.1325">
     <title lang="en">How the Grinch Stole Christmas</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1327">
-    <title lang="en">The Miniature Wife</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1327">
-    <title lang="en">Colin from Accounts S3</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1327">
-    <title lang="en">The Good Doctor S5</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218093000 +0100" channel="elcinema.1327">
-    <title lang="en">My Hero Academia S2</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218100000 +0100" channel="elcinema.1327">
-    <title lang="en">My Hero Academia S2</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1327">
-    <title lang="en">Matlock S2</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1327">
-    <title lang="en">Outlander S1</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1327">
-    <title lang="en">Shark Tank</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1327">
-    <title lang="en">Marble Hall Murders</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1327">
-    <title lang="en">The Good Doctor S5</title>
-  </programme>
-  <programme start="20261218150000 +0100" stop="20261218153000 +0100" channel="elcinema.1327">
-    <title lang="en">My Hero Academia</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218160000 +0100" channel="elcinema.1327">
     <title lang="en">My Hero Academia</title>
@@ -7146,38 +6852,38 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1327">
     <title lang="en">The Good Doctor S4</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1327">
+    <title lang="en">Outlander S1</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1327">
+    <title lang="en">Shark Tank</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1327">
+    <title lang="en">Marble Hall Murders</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1327">
     <title lang="en">Matlock S2</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218070000 +0100" channel="elcinema.1328">
-    <title lang="en">Black Clover S3</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1327">
+    <title lang="en">Outlander S1</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1328">
-    <title lang="en">FBI S9</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1327">
+    <title lang="en">Shark Tank</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1328">
-    <title lang="en">MobLand S2</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1327">
+    <title lang="en">Marble Hall Murders</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1328">
-    <title lang="en">S.W.A.T.</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1327">
+    <title lang="en">The Good Doctor S5</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1328">
-    <title lang="en">Mayor of Kingstown</title>
+  <programme start="20261221210000 +0100" stop="20261221213000 +0100" channel="elcinema.1327">
+    <title lang="en">My Hero Academia S2</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1328">
-    <title lang="en">Lawmen: Bass Reeves</title>
+  <programme start="20261221213000 +0100" stop="20261221220000 +0100" channel="elcinema.1327">
+    <title lang="en">My Hero Academia S2</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1328">
-    <title lang="en">Black Clover S3</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218130000 +0100" channel="elcinema.1328">
-    <title lang="en">Black Clover S3</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1328">
-    <title lang="en">American Hostage</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1328">
-    <title lang="en">The Agency: Central Intelligence</title>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1327">
+    <title lang="en">Matlock S2</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1328">
     <title lang="en">S.W.A.T.</title>
@@ -7341,26 +7047,41 @@
   <programme start="20261220223000 +0100" stop="20261220230000 +0100" channel="elcinema.1328">
     <title lang="en">Black Clover S2</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1328">
+    <title lang="en">Lawmen: Bass Reeves</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221003000 +0100" channel="elcinema.1328">
+    <title lang="en">Black Clover S3</title>
+  </programme>
+  <programme start="20261221003000 +0100" stop="20261221010000 +0100" channel="elcinema.1328">
+    <title lang="en">Black Clover S3</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1328">
+    <title lang="en">American Hostage</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1328">
     <title lang="en">Mayor of Kingstown</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218090000 +0100" channel="elcinema.1329">
-    <title lang="en">Britain's Got Talent 14</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1328">
+    <title lang="en">Lawmen: Bass Reeves</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1329">
-    <title lang="en">Prison Break S2</title>
+  <programme start="20261221180000 +0100" stop="20261221183000 +0100" channel="elcinema.1328">
+    <title lang="en">Black Clover S3</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1329">
-    <title lang="en">Prison Break S2</title>
+  <programme start="20261221183000 +0100" stop="20261221190000 +0100" channel="elcinema.1328">
+    <title lang="en">Black Clover S3</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1329">
-    <title lang="en">Sullivan's Crossing S3</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1328">
+    <title lang="en">American Hostage</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218140000 +0100" channel="elcinema.1329">
-    <title lang="en">Britain's Got Talent 14</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1328">
+    <title lang="en">The Agency: Central Intelligence</title>
   </programme>
-  <programme start="20261218140000 +0100" stop="20261218143000 +0100" channel="elcinema.1329">
-    <title lang="en">Prison Break S2</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1328">
+    <title lang="en">S.W.A.T.</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1328">
+    <title lang="en">Mayor of Kingstown</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1329">
     <title lang="en">Prison Break S2</title>
@@ -7458,21 +7179,6 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1329">
     <title lang="en">Little Fires Everywhere</title>
   </programme>
-  <programme start="20261218053000 +0100" stop="20261218074000 +0100" channel="elcinema.1330">
-    <title lang="en">The Rock</title>
-  </programme>
-  <programme start="20261218074000 +0100" stop="20261218100000 +0100" channel="elcinema.1330">
-    <title lang="en">The Last Duel</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218120000 +0100" channel="elcinema.1330">
-    <title lang="en">The Twilight Saga : Eclipse</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218132500 +0100" channel="elcinema.1330">
-    <title lang="en">Taxi</title>
-  </programme>
-  <programme start="20261218132500 +0100" stop="20261218150000 +0100" channel="elcinema.1330">
-    <title lang="en">Taxi</title>
-  </programme>
   <programme start="20261218150000 +0100" stop="20261218163000 +0100" channel="elcinema.1330">
     <title lang="en">Taxi 4</title>
   </programme>
@@ -7565,36 +7271,6 @@
   </programme>
   <programme start="20261220210500 +0100" stop="20261220232000 +0100" channel="elcinema.1330">
     <title lang="en">Cowboys &amp; Aliens</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1336">
-    <title lang="en">Yawmiat Wanis 4</title>
-  </programme>
-  <programme start="20261218080000 +0100" stop="20261218083000 +0100" channel="elcinema.1336">
-    <title lang="en">Umm El Oreef</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218090000 +0100" channel="elcinema.1336">
-    <title lang="en">Alf Layla wa Layla: Al Ashkif wa Set Al Mulah</title>
-  </programme>
-  <programme start="20261218091500 +0100" stop="20261218100000 +0100" channel="elcinema.1336">
-    <title lang="en">Rabea Taood</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218103000 +0100" channel="elcinema.1336">
-    <title lang="en">Farfasha 2</title>
-  </programme>
-  <programme start="20261218103000 +0100" stop="20261218110000 +0100" channel="elcinema.1336">
-    <title lang="en">Khayal Al Zell</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218114500 +0100" channel="elcinema.1336">
-    <title lang="en">Bayt Min Qiteatayn</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1336">
-    <title lang="en">Umm El Oreef</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218130000 +0100" channel="elcinema.1336">
-    <title lang="en">Alf Layla wa Layla: Al Ashkif wa Set Al Mulah</title>
-  </programme>
-  <programme start="20261218131500 +0100" stop="20261218140000 +0100" channel="elcinema.1336">
-    <title lang="en">Yawmiat Wanis 4</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1336">
     <title lang="en">El Layl wa El Qamar</title>
@@ -7725,8 +7401,29 @@
   <programme start="20261220221500 +0100" stop="20261220230000 +0100" channel="elcinema.1336">
     <title lang="en">Yawmiat Wanis 4</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261221003000 +0100" channel="elcinema.1336">
+    <title lang="en">Hatha Al Masaa</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1336">
+    <title lang="en">El Layl wa El Qamar</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1336">
     <title lang="en">Hatha Al Masaa</title>
+  </programme>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1336">
+    <title lang="en">Rabea Taood</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221193000 +0100" channel="elcinema.1336">
+    <title lang="en">Umm El Oreef</title>
+  </programme>
+  <programme start="20261221193000 +0100" stop="20261221200000 +0100" channel="elcinema.1336">
+    <title lang="en">Alf Layla wa Layla: Al Ashkif wa Set Al Mulah</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1336">
+    <title lang="en">Bayt Min Qiteatayn</title>
+  </programme>
+  <programme start="20261221221500 +0100" stop="20261221230000 +0100" channel="elcinema.1336">
+    <title lang="en">Yawmiat Wanis 4</title>
   </programme>
   <programme start="20261219013000 +0100" stop="20261219020000 +0100" channel="elcinema.1339">
     <title lang="en">The Smurfs</title>
@@ -7775,21 +7472,6 @@
   </programme>
   <programme start="20261220121000 +0100" stop="20261220130000 +0100" channel="elcinema.1339">
     <title lang="en">Forsa Akheera</title>
-  </programme>
-  <programme start="20261218063000 +0100" stop="20261218070000 +0100" channel="elcinema.1340">
-    <title lang="en">Studio 23</title>
-  </programme>
-  <programme start="20261218100500 +0100" stop="20261218113000 +0100" channel="elcinema.1340">
-    <title lang="en">Top Chef Vip</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218123000 +0100" channel="elcinema.1340">
-    <title lang="en">Sing To Me In the Air</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218140500 +0100" channel="elcinema.1340">
-    <title lang="en">Big Time Podcast</title>
-  </programme>
-  <programme start="20261218140500 +0100" stop="20261218154500 +0100" channel="elcinema.1340">
-    <title lang="en">Second Chance</title>
   </programme>
   <programme start="20261218233500 +0100" stop="20261219000000 +0100" channel="elcinema.1340">
     <title lang="en">Studio 23</title>
@@ -7905,23 +7587,44 @@
   <programme start="20261220220500 +0100" stop="20261220232500 +0100" channel="elcinema.1340">
     <title lang="en">Top Chef Vip</title>
   </programme>
+  <programme start="20261220230500 +0100" stop="20261221000000 +0100" channel="elcinema.1340">
+    <title lang="en">Sharara</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221004500 +0100" channel="elcinema.1340">
+    <title lang="en">Dekat Al Eabid</title>
+  </programme>
+  <programme start="20261221004500 +0100" stop="20261221013500 +0100" channel="elcinema.1340">
+    <title lang="en">Ayelti Terbah</title>
+  </programme>
   <programme start="20261221162000 +0100" stop="20261221165300 +0100" channel="elcinema.1340">
     <title lang="en">Genius</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1341">
-    <title lang="en">Layl Om Elbanat</title>
+  <programme start="20261221165300 +0100" stop="20261221173000 +0100" channel="elcinema.1340">
+    <title lang="en">Genius</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1341">
-    <title lang="en">Al Mohafaza 15</title>
+  <programme start="20261221173000 +0100" stop="20261221181500 +0100" channel="elcinema.1340">
+    <title lang="en">Al Batal</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218100000 +0100" channel="elcinema.1341">
-    <title lang="en">Al-Dealer</title>
+  <programme start="20261221181500 +0100" stop="20261221191500 +0100" channel="elcinema.1340">
+    <title lang="en">Sharara</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218120000 +0100" channel="elcinema.1341">
-    <title lang="en">Tita Rahiba</title>
+  <programme start="20261221191500 +0100" stop="20261221200000 +0100" channel="elcinema.1340">
+    <title lang="en">Dekat Al Eabid</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1341">
-    <title lang="en">Saadet Al Majnoun</title>
+  <programme start="20261221200000 +0100" stop="20261221204500 +0100" channel="elcinema.1340">
+    <title lang="en">Ayelti Terbah</title>
+  </programme>
+  <programme start="20261221204500 +0100" stop="20261221211600 +0100" channel="elcinema.1340">
+    <title lang="en">Genius</title>
+  </programme>
+  <programme start="20261221211600 +0100" stop="20261221214500 +0100" channel="elcinema.1340">
+    <title lang="en">Genius</title>
+  </programme>
+  <programme start="20261221214500 +0100" stop="20261221223000 +0100" channel="elcinema.1340">
+    <title lang="en">Al Batal</title>
+  </programme>
+  <programme start="20261221223000 +0100" stop="20261221230500 +0100" channel="elcinema.1340">
+    <title lang="en">Kan Ya Makan</title>
   </programme>
   <programme start="20261218140000 +0100" stop="20261218160000 +0100" channel="elcinema.1341">
     <title lang="en">Al-Dealer</title>
@@ -8010,20 +7713,29 @@
   <programme start="20261220220000 +0100" stop="20261221000000 +0100" channel="elcinema.1341">
     <title lang="en">Drs Khsosy</title>
   </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1341">
+    <title lang="en">Layl Om Elbanat</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1341">
+    <title lang="en">Al Mohafaza 15</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="elcinema.1341">
     <title lang="en">Layl Om Elbanat</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1349">
-    <title lang="en">Maakon Ala Al Hawaa: Haim Abdel Dayem</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1341">
+    <title lang="en">Al Mohafaza 15</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1349">
-    <title lang="en">Al Yateem</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1341">
+    <title lang="en">Saadet Al Majnoun</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1349">
-    <title lang="en">The Martyr of Kufa</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1341">
+    <title lang="en">Bayt Ahly</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1349">
-    <title lang="en">Daw Aswad</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1341">
+    <title lang="en">Bayt Ahly</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261222000000 +0100" channel="elcinema.1341">
+    <title lang="en">El Haramy wel Abeet</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1349">
     <title lang="en">Al Yateem</title>
@@ -8078,9 +7790,6 @@
   </programme>
   <programme start="20261220210000 +0100" stop="20261220220000 +0100" channel="elcinema.1349">
     <title lang="en">The Martyr of Kufa</title>
-  </programme>
-  <programme start="20261218145000 +0100" stop="20261218153000 +0100" channel="elcinema.1352">
-    <title lang="en">Majarih</title>
   </programme>
   <programme start="20261218231000 +0100" stop="20261218235000 +0100" channel="elcinema.1352">
     <title lang="en">Eulum Al Awalin 6</title>
@@ -8165,30 +7874,6 @@
   </programme>
   <programme start="20261220223000 +0100" stop="20261220231000 +0100" channel="elcinema.1352">
     <title lang="en">Deyrtna</title>
-  </programme>
-  <programme start="20261218065000 +0100" stop="20261218074500 +0100" channel="elcinema.1354">
-    <title lang="en">Ali Klay</title>
-  </programme>
-  <programme start="20261218074500 +0100" stop="20261218083000 +0100" channel="elcinema.1354">
-    <title lang="en">Ana Horra</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218093000 +0100" channel="elcinema.1354">
-    <title lang="en">Vanshaj</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218103000 +0100" channel="elcinema.1354">
-    <title lang="en">Golden Boy S2</title>
-  </programme>
-  <programme start="20261218103000 +0100" stop="20261218113000 +0100" channel="elcinema.1354">
-    <title lang="en">Mal Al Donia</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1354">
-    <title lang="en">Jawabak Thahab</title>
-  </programme>
-  <programme start="20261218133000 +0100" stop="20261218143000 +0100" channel="elcinema.1354">
-    <title lang="en">Ali Klay</title>
-  </programme>
-  <programme start="20261218143000 +0100" stop="20261218153000 +0100" channel="elcinema.1354">
-    <title lang="en">Ana Horra</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218160000 +0100" channel="elcinema.1354">
     <title lang="en">The Queen</title>
@@ -8301,18 +7986,6 @@
   <programme start="20261220211500 +0100" stop="20261220230000 +0100" channel="elcinema.1354">
     <title lang="en">Africano</title>
   </programme>
-  <programme start="20261218050000 +0100" stop="20261218070000 +0100" channel="elcinema.1358">
-    <title lang="en">Omar wa Salma 2</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218090000 +0100" channel="elcinema.1358">
-    <title lang="en">Al-Milyuneir</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218130000 +0100" channel="elcinema.1358">
-    <title lang="en">Julio we Romiet</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218150000 +0100" channel="elcinema.1358">
-    <title lang="en">Sameer Abu Elneel</title>
-  </programme>
   <programme start="20261218150000 +0100" stop="20261218170000 +0100" channel="elcinema.1358">
     <title lang="en">Al-Milyuneir</title>
   </programme>
@@ -8382,29 +8055,20 @@
   <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="elcinema.1358">
     <title lang="en">Afreet Transit</title>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218073000 +0100" channel="elcinema.1366">
-    <title lang="en">El Aswar</title>
+  <programme start="20261220230000 +0100" stop="20261221010000 +0100" channel="elcinema.1358">
+    <title lang="en">Elzoga 13</title>
   </programme>
-  <programme start="20261218073000 +0100" stop="20261218075000 +0100" channel="elcinema.1366">
-    <title lang="en">دورايمون</title>
+  <programme start="20261221010000 +0100" stop="20261221030000 +0100" channel="elcinema.1358">
+    <title lang="en">Abou Kartoona</title>
   </programme>
-  <programme start="20261218083000 +0100" stop="20261218093000 +0100" channel="elcinema.1366">
-    <title lang="en">Fayez El Toush 1</title>
+  <programme start="20261221170000 +0100" stop="20261221190000 +0100" channel="elcinema.1358">
+    <title lang="en">Abou Kartoona</title>
   </programme>
-  <programme start="20261218093000 +0100" stop="20261218103000 +0100" channel="elcinema.1366">
-    <title lang="en">Khafya Al Leyl</title>
+  <programme start="20261221190000 +0100" stop="20261221210000 +0100" channel="elcinema.1358">
+    <title lang="en">Keda Reda</title>
   </programme>
-  <programme start="20261218103000 +0100" stop="20261218113000 +0100" channel="elcinema.1366">
-    <title lang="en">El Aswar</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218120000 +0100" channel="elcinema.1366">
-    <title lang="en">Minkum Wa Elaykum Wal Salam Alaykum 2</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218124500 +0100" channel="elcinema.1366">
-    <title lang="en">Al Juhood</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1366">
-    <title lang="en">Sabaa Sanayie</title>
+  <programme start="20261221210000 +0100" stop="20261221230000 +0100" channel="elcinema.1358">
+    <title lang="en">Khalawees</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1366">
     <title lang="en">Fayez El Toush 1</title>
@@ -8529,15 +8193,6 @@
   <programme start="20261220223000 +0100" stop="20261220233000 +0100" channel="elcinema.1366">
     <title lang="en">El Aswar</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1367">
-    <title lang="en">Rouge Eswed</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1367">
-    <title lang="en">Shehadat Moamlet Atfal</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1367">
-    <title lang="en">Tawabea</title>
-  </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1367">
     <title lang="en">Rouge Eswed</title>
   </programme>
@@ -8586,29 +8241,11 @@
   <programme start="20261221160000 +0100" stop="20261221163000 +0100" channel="elcinema.1367">
     <title lang="en">The Web</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1371">
-    <title lang="en">Erkenci Kus</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1367">
+    <title lang="en">Rouge Eswed</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1371">
-    <title lang="en">Falling Leaves S3</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1371">
-    <title lang="en">Rayya Wi Sekinnah</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1371">
-    <title lang="en">Forbidden Apple S6</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1371">
-    <title lang="en">Family Secrets</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1371">
-    <title lang="en">Al Saif Al Akheer</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1371">
-    <title lang="en">In Between</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1371">
-    <title lang="en">Erkenci Kus</title>
+  <programme start="20261221224500 +0100" stop="20261221233000 +0100" channel="elcinema.1367">
+    <title lang="en">The Web</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1371">
     <title lang="en">Falling Leaves S3</title>
@@ -8733,29 +8370,26 @@
   <programme start="20261220210000 +0100" stop="20261220220000 +0100" channel="elcinema.1371">
     <title lang="en">Al Saif Al Akheer</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1373">
-    <title lang="en">Wounded Birds</title>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1371">
+    <title lang="en">In Between</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1373">
-    <title lang="en">Establishment: Osman S2</title>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1371">
+    <title lang="en">Erkenci Kus</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1373">
-    <title lang="en">Saraswatichandra</title>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1371">
+    <title lang="en">Falling Leaves S3</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1373">
-    <title lang="en">Hear Me</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1371">
+    <title lang="en">Forbidden Apple S6</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1373">
-    <title lang="en">Souk Al-Khodaar</title>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1371">
+    <title lang="en">Rayya Wi Sekinnah</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1373">
-    <title lang="en">Sen Anlat Karadeniz</title>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1371">
+    <title lang="en">Family Secrets</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1373">
-    <title lang="en">Wounded Birds</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1373">
-    <title lang="en">Establishment: Osman S2</title>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1371">
+    <title lang="en">Al Saif Al Akheer</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261219000000 +0100" channel="elcinema.1373">
     <title lang="en">Wounded Birds</title>
@@ -8865,8 +8499,26 @@
   <programme start="20261220210000 +0100" stop="20261220220000 +0100" channel="elcinema.1373">
     <title lang="en">Souk Al-Khodaar</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1374">
-    <title lang="en">Abu Al-Aroussa</title>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="elcinema.1373">
+    <title lang="en">Wounded Birds</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="elcinema.1373">
+    <title lang="en">Establishment: Osman S2</title>
+  </programme>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="elcinema.1373">
+    <title lang="en">Souk Al-Khodaar</title>
+  </programme>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1373">
+    <title lang="en">Hear Me</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221200000 +0100" channel="elcinema.1373">
+    <title lang="en">Saraswatichandra</title>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="elcinema.1373">
+    <title lang="en">Sen Anlat Karadeniz</title>
+  </programme>
+  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="elcinema.1373">
+    <title lang="en">Souk Al-Khodaar</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261218233000 +0100" channel="elcinema.1374">
     <title lang="en">Swiss Family Robinson</title>
@@ -8903,15 +8555,6 @@
   </programme>
   <programme start="20261220180000 +0100" stop="20261220190000 +0100" channel="elcinema.1374">
     <title lang="en">Abu Al-Aroussa</title>
-  </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1382">
-    <title lang="en">Nasamat Ayloul</title>
-  </programme>
-  <programme start="20261218070000 +0100" stop="20261218073000 +0100" channel="elcinema.1383">
-    <title lang="en">Al-Arraab</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218103000 +0100" channel="elcinema.1383">
-    <title lang="en">Al Ghorbal</title>
   </programme>
   <programme start="20261218230000 +0100" stop="20261218233000 +0100" channel="elcinema.1383">
     <title lang="en">YooHoo and Friends</title>
@@ -8951,39 +8594,6 @@
   </programme>
   <programme start="20261220223000 +0100" stop="20261220230000 +0100" channel="elcinema.1383">
     <title lang="en">The Cat in the Hat Knows a Lot About That!</title>
-  </programme>
-  <programme start="20261218062500 +0100" stop="20261218071500 +0100" channel="elcinema.1390">
-    <title lang="en">Deep in Love</title>
-  </programme>
-  <programme start="20261218071500 +0100" stop="20261218080500 +0100" channel="elcinema.1390">
-    <title lang="en">Deep in Love</title>
-  </programme>
-  <programme start="20261218080500 +0100" stop="20261218090000 +0100" channel="elcinema.1390">
-    <title lang="en">Deep in Love</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218094000 +0100" channel="elcinema.1390">
-    <title lang="en">Deep in Love</title>
-  </programme>
-  <programme start="20261218094000 +0100" stop="20261218103800 +0100" channel="elcinema.1390">
-    <title lang="en">Cranberry Sorbet S2</title>
-  </programme>
-  <programme start="20261218103800 +0100" stop="20261218113000 +0100" channel="elcinema.1390">
-    <title lang="en">Cranberry Sorbet S2</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218122500 +0100" channel="elcinema.1390">
-    <title lang="en">Cranberry Sorbet S2</title>
-  </programme>
-  <programme start="20261218122500 +0100" stop="20261218132000 +0100" channel="elcinema.1390">
-    <title lang="en">Cranberry Sorbet S2</title>
-  </programme>
-  <programme start="20261218132000 +0100" stop="20261218141500 +0100" channel="elcinema.1390">
-    <title lang="en">Cranberry Sorbet S2</title>
-  </programme>
-  <programme start="20261218141500 +0100" stop="20261218150000 +0100" channel="elcinema.1390">
-    <title lang="en">Deep in Love</title>
-  </programme>
-  <programme start="20261218150000 +0100" stop="20261218155000 +0100" channel="elcinema.1390">
-    <title lang="en">Deep in Love</title>
   </programme>
   <programme start="20261218155000 +0100" stop="20261218163500 +0100" channel="elcinema.1390">
     <title lang="en">Deep in Love</title>
@@ -9159,23 +8769,38 @@
   <programme start="20261220221500 +0100" stop="20261220231000 +0100" channel="elcinema.1390">
     <title lang="en">Kizil Goncalar S2</title>
   </programme>
+  <programme start="20261220231000 +0100" stop="20261221000000 +0100" channel="elcinema.1390">
+    <title lang="en">Kizil Goncalar S2</title>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221004500 +0100" channel="elcinema.1390">
+    <title lang="en">Deep in Love</title>
+  </programme>
+  <programme start="20261221004500 +0100" stop="20261221014000 +0100" channel="elcinema.1390">
+    <title lang="en">Cranberry Sorbet S2</title>
+  </programme>
   <programme start="20261221162000 +0100" stop="20261221171000 +0100" channel="elcinema.1390">
     <title lang="en">Cranberry Sorbet S2</title>
   </programme>
-  <programme start="20261218055000 +0100" stop="20261218073000 +0100" channel="elcinema.1391">
-    <title lang="en">The Artist</title>
+  <programme start="20261221171000 +0100" stop="20261221180000 +0100" channel="elcinema.1390">
+    <title lang="en">Forbidden Apple S5</title>
   </programme>
-  <programme start="20261218073000 +0100" stop="20261218091500 +0100" channel="elcinema.1391">
-    <title lang="en">Dear John</title>
+  <programme start="20261221180000 +0100" stop="20261221190000 +0100" channel="elcinema.1390">
+    <title lang="en">My Siblings S4</title>
   </programme>
-  <programme start="20261218091500 +0100" stop="20261218120000 +0100" channel="elcinema.1391">
-    <title lang="en">Interstellar</title>
+  <programme start="20261221190000 +0100" stop="20261221194500 +0100" channel="elcinema.1390">
+    <title lang="en">Cranberry Sorbet S2</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218135000 +0100" channel="elcinema.1391">
-    <title lang="en">360</title>
+  <programme start="20261221194500 +0100" stop="20261221204000 +0100" channel="elcinema.1390">
+    <title lang="en">Cranberry Sorbet S2</title>
   </programme>
-  <programme start="20261218135000 +0100" stop="20261218155000 +0100" channel="elcinema.1391">
-    <title lang="en">Every Thing Will Be Fine</title>
+  <programme start="20261221204000 +0100" stop="20261221212500 +0100" channel="elcinema.1390">
+    <title lang="en">Deep in Love</title>
+  </programme>
+  <programme start="20261221212500 +0100" stop="20261221222000 +0100" channel="elcinema.1390">
+    <title lang="en">My Siblings S4</title>
+  </programme>
+  <programme start="20261221222000 +0100" stop="20261221231000 +0100" channel="elcinema.1390">
+    <title lang="en">Kizil Goncalar S2</title>
   </programme>
   <programme start="20261218155000 +0100" stop="20261218180000 +0100" channel="elcinema.1391">
     <title lang="en">Amélie / Le Fabuleux Destin d'Amélie Poulain</title>
@@ -9255,35 +8880,23 @@
   <programme start="20261220211500 +0100" stop="20261220233500 +0100" channel="elcinema.1391">
     <title lang="en">King Richard</title>
   </programme>
-  <programme start="20261218065500 +0100" stop="20261218071000 +0100" channel="elcinema.1392">
-    <title lang="en">Enchantimals: Tales from Everwilde S2</title>
+  <programme start="20261220233000 +0100" stop="20261221011000 +0100" channel="elcinema.1391">
+    <title lang="en">Ghosts of Girlfriends Past</title>
   </programme>
-  <programme start="20261218071000 +0100" stop="20261218072500 +0100" channel="elcinema.1392">
-    <title lang="en">Charlie and Lola S3</title>
+  <programme start="20261221011000 +0100" stop="20261221040000 +0100" channel="elcinema.1391">
+    <title lang="en">Interstellar</title>
   </programme>
-  <programme start="20261218072500 +0100" stop="20261218074000 +0100" channel="elcinema.1392">
-    <title lang="en">Charlie and Lola S3</title>
+  <programme start="20261221170000 +0100" stop="20261221183500 +0100" channel="elcinema.1391">
+    <title lang="en">The Rebound</title>
   </programme>
-  <programme start="20261218074000 +0100" stop="20261218081000 +0100" channel="elcinema.1392">
-    <title lang="en">The Mighty Ones S2</title>
+  <programme start="20261221183500 +0100" stop="20261221193500 +0100" channel="elcinema.1391">
+    <title lang="en">VMax: No Straight Line</title>
   </programme>
-  <programme start="20261218081000 +0100" stop="20261218082000 +0100" channel="elcinema.1392">
-    <title lang="en">Matchbox Adventures S3</title>
+  <programme start="20261221193500 +0100" stop="20261221212000 +0100" channel="elcinema.1391">
+    <title lang="en">The Winning Season</title>
   </programme>
-  <programme start="20261218082000 +0100" stop="20261218085000 +0100" channel="elcinema.1392">
-    <title lang="en">Lego Jurassic World: Legend of Isla Nublar</title>
-  </programme>
-  <programme start="20261218085000 +0100" stop="20261218090000 +0100" channel="elcinema.1392">
-    <title lang="en">Tee and Mo</title>
-  </programme>
-  <programme start="20261218090000 +0100" stop="20261218113500 +0100" channel="elcinema.1392">
-    <title lang="en">Harry Potter and the Goblet of Fire</title>
-  </programme>
-  <programme start="20261218113500 +0100" stop="20261218131500 +0100" channel="elcinema.1392">
-    <title lang="en">The Croods</title>
-  </programme>
-  <programme start="20261218131500 +0100" stop="20261218151000 +0100" channel="elcinema.1392">
-    <title lang="en">Space Jam: A New Legacy</title>
+  <programme start="20261221212000 +0100" stop="20261221233000 +0100" channel="elcinema.1391">
+    <title lang="en">The Prestige</title>
   </programme>
   <programme start="20261218151000 +0100" stop="20261218163500 +0100" channel="elcinema.1392">
     <title lang="en">The Secret Life of Pets</title>
@@ -9567,29 +9180,47 @@
   <programme start="20261220225000 +0100" stop="20261221000800 +0100" channel="elcinema.1392">
     <title lang="en">Team Hot Wheels: The Origin of Awesome!</title>
   </programme>
-  <programme start="20261218075000 +0100" stop="20261218084000 +0100" channel="elcinema.1393">
-    <title lang="en">Revolution</title>
+  <programme start="20261221000500 +0100" stop="20261221002000 +0100" channel="elcinema.1392">
+    <title lang="en">The Pingu Show</title>
   </programme>
-  <programme start="20261218101000 +0100" stop="20261218110000 +0100" channel="elcinema.1393">
-    <title lang="en">The Great House Giveaway S2</title>
+  <programme start="20261221002000 +0100" stop="20261221003000 +0100" channel="elcinema.1392">
+    <title lang="en">Bing S3</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218115000 +0100" channel="elcinema.1393">
-    <title lang="en">The Iris Affair</title>
+  <programme start="20261221003000 +0100" stop="20261221004000 +0100" channel="elcinema.1392">
+    <title lang="en">Bing S3</title>
   </programme>
-  <programme start="20261218115000 +0100" stop="20261218120000 +0100" channel="elcinema.1393">
-    <title lang="en">The Unserious Race</title>
+  <programme start="20261221004000 +0100" stop="20261221004500 +0100" channel="elcinema.1392">
+    <title lang="en">Adam Wa Mishmish 2</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1393">
-    <title lang="en">No Man's Land S2</title>
+  <programme start="20261221004500 +0100" stop="20261221005000 +0100" channel="elcinema.1392">
+    <title lang="en">Adam Wa Mishmish 2</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1393">
-    <title lang="en">The Hunting Wives S2</title>
+  <programme start="20261221005000 +0100" stop="20261221005500 +0100" channel="elcinema.1392">
+    <title lang="en">Adam Wa Mishmish 2</title>
   </programme>
-  <programme start="20261218140000 +0100" stop="20261218144500 +0100" channel="elcinema.1393">
-    <title lang="en">The Real Housewives of Dubai</title>
+  <programme start="20261221005500 +0100" stop="20261221011000 +0100" channel="elcinema.1392">
+    <title lang="en">Ninjago: Masters of Spinjitzu</title>
   </programme>
-  <programme start="20261218144500 +0100" stop="20261218153000 +0100" channel="elcinema.1393">
-    <title lang="en">The Real Housewives of Dubai</title>
+  <programme start="20261221011000 +0100" stop="20261221011500 +0100" channel="elcinema.1392">
+    <title lang="en">Barbie: Fashion Stories</title>
+  </programme>
+  <programme start="20261221011500 +0100" stop="20261221012500 +0100" channel="elcinema.1392">
+    <title lang="en">Hot Wheels City S2</title>
+  </programme>
+  <programme start="20261221012500 +0100" stop="20261221014000 +0100" channel="elcinema.1392">
+    <title lang="en">Enchantimals: Tales from Everwilde S2</title>
+  </programme>
+  <programme start="20261221173000 +0100" stop="20261221190000 +0100" channel="elcinema.1392">
+    <title lang="en">Wallace &amp; Gromit: The Curse of the Were-Rabbit</title>
+  </programme>
+  <programme start="20261221190000 +0100" stop="20261221211000 +0100" channel="elcinema.1392">
+    <title lang="en">Harry Potter and the Deathly Hallows: Part 2</title>
+  </programme>
+  <programme start="20261221211000 +0100" stop="20261221223500 +0100" channel="elcinema.1392">
+    <title lang="en">Over the Hedge</title>
+  </programme>
+  <programme start="20261221223500 +0100" stop="20261222000500 +0100" channel="elcinema.1392">
+    <title lang="en">Penguins of Madagascar</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218162500 +0100" channel="elcinema.1393">
     <title lang="en">The Real Housewives of Dubai</title>
@@ -9720,47 +9351,35 @@
   <programme start="20261220225500 +0100" stop="20261220234000 +0100" channel="elcinema.1393">
     <title lang="en">Side Hustlers</title>
   </programme>
-  <programme start="20261218060000 +0100" stop="20261218070000 +0100" channel="elcinema.1394">
-    <title lang="en">Show Me a Hero</title>
+  <programme start="20261220233000 +0100" stop="20261221001500 +0100" channel="elcinema.1393">
+    <title lang="en">Revolution</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1394">
-    <title lang="en">Band of Brothers</title>
+  <programme start="20261221164000 +0100" stop="20261221173000 +0100" channel="elcinema.1393">
+    <title lang="en">Peacemaker S2</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218083000 +0100" channel="elcinema.1394">
-    <title lang="en">Avenue 5 S2</title>
+  <programme start="20261221173000 +0100" stop="20261221180500 +0100" channel="elcinema.1393">
+    <title lang="en">Bump S5</title>
   </programme>
-  <programme start="20261218083000 +0100" stop="20261218090500 +0100" channel="elcinema.1394">
-    <title lang="en">The Rehearsal</title>
+  <programme start="20261221180500 +0100" stop="20261221190000 +0100" channel="elcinema.1393">
+    <title lang="en">Below Deck S11</title>
   </programme>
-  <programme start="20261218090500 +0100" stop="20261218093500 +0100" channel="elcinema.1394">
-    <title lang="en">The Rehearsal</title>
+  <programme start="20261221190000 +0100" stop="20261221193500 +0100" channel="elcinema.1393">
+    <title lang="en">Bump S5</title>
   </programme>
-  <programme start="20261218093500 +0100" stop="20261218100000 +0100" channel="elcinema.1394">
-    <title lang="en">Somebody Somewhere</title>
+  <programme start="20261221193500 +0100" stop="20261221205000 +0100" channel="elcinema.1393">
+    <title lang="en">Out Deh: The Youth of Jamaica</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218103000 +0100" channel="elcinema.1394">
-    <title lang="en">Somebody Somewhere</title>
+  <programme start="20261221205000 +0100" stop="20261221210500 +0100" channel="elcinema.1393">
+    <title lang="en">The Unserious Race</title>
   </programme>
-  <programme start="20261218103000 +0100" stop="20261218113000 +0100" channel="elcinema.1394">
-    <title lang="en">The Plot Against America</title>
+  <programme start="20261221210500 +0100" stop="20261221215000 +0100" channel="elcinema.1393">
+    <title lang="en">Brilliant Minds S2</title>
   </programme>
-  <programme start="20261218113000 +0100" stop="20261218120000 +0100" channel="elcinema.1394">
-    <title lang="en">Painting with John S3</title>
+  <programme start="20261221215000 +0100" stop="20261221225000 +0100" channel="elcinema.1393">
+    <title lang="en">The Other Side of Fear</title>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218123000 +0100" channel="elcinema.1394">
-    <title lang="en">A Black Lady Sketch Show S4</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218130000 +0100" channel="elcinema.1394">
-    <title lang="en">A Black Lady Sketch Show S4</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1394">
-    <title lang="en">The Gilded Age S4</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1394">
-    <title lang="en">The Regime</title>
-  </programme>
-  <programme start="20261218150000 +0100" stop="20261218153000 +0100" channel="elcinema.1394">
-    <title lang="en">The Sex Lives of College Girls S2</title>
+  <programme start="20261221225000 +0100" stop="20261221233000 +0100" channel="elcinema.1393">
+    <title lang="en">Method Movie 3</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218160000 +0100" channel="elcinema.1394">
     <title lang="en">The Sex Lives of College Girls S3</title>
@@ -9966,39 +9585,6 @@
   <programme start="20261220224000 +0100" stop="20261220235000 +0100" channel="elcinema.1394">
     <title lang="en">Band of Brothers</title>
   </programme>
-  <programme start="20261218062000 +0100" stop="20261218072500 +0100" channel="elcinema.1395">
-    <title lang="en">Olive Kitteridge</title>
-  </programme>
-  <programme start="20261218072500 +0100" stop="20261218081000 +0100" channel="elcinema.1395">
-    <title lang="en">Homicide for the Holidays S6</title>
-  </programme>
-  <programme start="20261218081000 +0100" stop="20261218085500 +0100" channel="elcinema.1395">
-    <title lang="en">The Mentalist S3</title>
-  </programme>
-  <programme start="20261218085500 +0100" stop="20261218094000 +0100" channel="elcinema.1395">
-    <title lang="en">Chicago Fire S14</title>
-  </programme>
-  <programme start="20261218094000 +0100" stop="20261218102500 +0100" channel="elcinema.1395">
-    <title lang="en">Law &amp; Order: Special Victims Unit S27</title>
-  </programme>
-  <programme start="20261218102500 +0100" stop="20261218112000 +0100" channel="elcinema.1395">
-    <title lang="en">Chicago Med S11</title>
-  </programme>
-  <programme start="20261218112000 +0100" stop="20261218121000 +0100" channel="elcinema.1395">
-    <title lang="en">Homicide for the Holidays S6</title>
-  </programme>
-  <programme start="20261218121000 +0100" stop="20261218130000 +0100" channel="elcinema.1395">
-    <title lang="en">The Good Daughter</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218135000 +0100" channel="elcinema.1395">
-    <title lang="en">Dexter S2</title>
-  </programme>
-  <programme start="20261218135000 +0100" stop="20261218144500 +0100" channel="elcinema.1395">
-    <title lang="en">Dexter S2</title>
-  </programme>
-  <programme start="20261218144500 +0100" stop="20261218153000 +0100" channel="elcinema.1395">
-    <title lang="en">The Mentalist S3</title>
-  </programme>
   <programme start="20261218153000 +0100" stop="20261218163000 +0100" channel="elcinema.1395">
     <title lang="en">The Good Daughter</title>
   </programme>
@@ -10173,20 +9759,41 @@
   <programme start="20261220223500 +0100" stop="20261220232500 +0100" channel="elcinema.1395">
     <title lang="en">Homicide for the Holidays S6</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261220234500 +0100" channel="elcinema.1395">
+    <title lang="en">Homicide for the Holidays S6</title>
+  </programme>
+  <programme start="20261220234500 +0100" stop="20261221003000 +0100" channel="elcinema.1395">
+    <title lang="en">The Irrational S2</title>
+  </programme>
+  <programme start="20261221003000 +0100" stop="20261221011500 +0100" channel="elcinema.1395">
+    <title lang="en">Chicago Fire S14</title>
+  </programme>
+  <programme start="20261221011500 +0100" stop="20261221020000 +0100" channel="elcinema.1395">
+    <title lang="en">Law &amp; Order: Special Victims Unit S27</title>
+  </programme>
   <programme start="20261221161000 +0100" stop="20261221170000 +0100" channel="elcinema.1395">
     <title lang="en">Dexter S2</title>
   </programme>
-  <programme start="20261218070000 +0100" stop="20261218080000 +0100" channel="elcinema.1398">
-    <title lang="en">My Family and I</title>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="elcinema.1395">
+    <title lang="en">Dexter S2</title>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218090000 +0100" channel="elcinema.1398">
-    <title lang="en">Ahlam Kabira</title>
+  <programme start="20261221180000 +0100" stop="20261221185500 +0100" channel="elcinema.1395">
+    <title lang="en">Homicide for the Holidays S6</title>
   </programme>
-  <programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="elcinema.1398">
-    <title lang="en">The Banner People S2: the Chivalry of the Elders</title>
+  <programme start="20261221185500 +0100" stop="20261221200000 +0100" channel="elcinema.1395">
+    <title lang="en">Animal Kingdom S6</title>
   </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1398">
-    <title lang="en">Bi Kams Arwah</title>
+  <programme start="20261221200000 +0100" stop="20261221204500 +0100" channel="elcinema.1395">
+    <title lang="en">The Mentalist S3</title>
+  </programme>
+  <programme start="20261221204500 +0100" stop="20261221213000 +0100" channel="elcinema.1395">
+    <title lang="en">Law &amp; Order S25</title>
+  </programme>
+  <programme start="20261221213000 +0100" stop="20261221221500 +0100" channel="elcinema.1395">
+    <title lang="en">Chicago Fire S14</title>
+  </programme>
+  <programme start="20261221221500 +0100" stop="20261221230000 +0100" channel="elcinema.1395">
+    <title lang="en">Law &amp; Order: Special Victims Unit S27</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1398">
     <title lang="en">Al-Hajjaj</title>
@@ -10262,33 +9869,6 @@
   </programme>
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1398">
     <title lang="en">Al-Hajjaj</title>
-  </programme>
-  <programme start="20261218063000 +0100" stop="20261218072000 +0100" channel="elcinema.1399">
-    <title lang="en">Stiletto</title>
-  </programme>
-  <programme start="20261218072000 +0100" stop="20261218081000 +0100" channel="elcinema.1399">
-    <title lang="en">Touba</title>
-  </programme>
-  <programme start="20261218081000 +0100" stop="20261218091500 +0100" channel="elcinema.1399">
-    <title lang="en">Leh Laa 2</title>
-  </programme>
-  <programme start="20261218091500 +0100" stop="20261218100000 +0100" channel="elcinema.1399">
-    <title lang="en">Qabeel</title>
-  </programme>
-  <programme start="20261218100000 +0100" stop="20261218110000 +0100" channel="elcinema.1399">
-    <title lang="en">My Name Is Farah</title>
-  </programme>
-  <programme start="20261218110000 +0100" stop="20261218120000 +0100" channel="elcinema.1399">
-    <title lang="en">El Leaba 3: El Laeb Mae El Kobar</title>
-  </programme>
-  <programme start="20261218120000 +0100" stop="20261218130000 +0100" channel="elcinema.1399">
-    <title lang="en">Stiletto</title>
-  </programme>
-  <programme start="20261218130000 +0100" stop="20261218140000 +0100" channel="elcinema.1399">
-    <title lang="en">Touba</title>
-  </programme>
-  <programme start="20261218140000 +0100" stop="20261218150000 +0100" channel="elcinema.1399">
-    <title lang="en">Leh Laa 2</title>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218160000 +0100" channel="elcinema.1399">
     <title lang="en">Qabeel</title>
@@ -10467,41 +10047,44 @@
   <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="elcinema.1399">
     <title lang="en">Stiletto</title>
   </programme>
+  <programme start="20261220230000 +0100" stop="20261220233500 +0100" channel="elcinema.1399">
+    <title lang="en">Touba</title>
+  </programme>
+  <programme start="20261220233500 +0100" stop="20261221001500 +0100" channel="elcinema.1399">
+    <title lang="en">Qabeel</title>
+  </programme>
+  <programme start="20261221001500 +0100" stop="20261221013500 +0100" channel="elcinema.1399">
+    <title lang="en">My Name Is Farah</title>
+  </programme>
   <programme start="20261221160000 +0100" stop="20261221163500 +0100" channel="elcinema.1399">
     <title lang="en">My Name Is Farah</title>
   </programme>
-  <programme start="20261218113000 +0100" stop="20261218120000 +0100" channel="elcinema.1401">
-    <title lang="en">Maristan</title>
+  <programme start="20261221163500 +0100" stop="20261221170000 +0100" channel="elcinema.1399">
+    <title lang="en">El Leaba 3: El Laeb Mae El Kobar</title>
+  </programme>
+  <programme start="20261221170000 +0100" stop="20261221180500 +0100" channel="elcinema.1399">
+    <title lang="en">Stiletto</title>
+  </programme>
+  <programme start="20261221180500 +0100" stop="20261221184500 +0100" channel="elcinema.1399">
+    <title lang="en">Touba</title>
+  </programme>
+  <programme start="20261221184500 +0100" stop="20261221194500 +0100" channel="elcinema.1399">
+    <title lang="en">Leh Laa 2</title>
+  </programme>
+  <programme start="20261221194500 +0100" stop="20261221203000 +0100" channel="elcinema.1399">
+    <title lang="en">Qabeel</title>
+  </programme>
+  <programme start="20261221203000 +0100" stop="20261221211500 +0100" channel="elcinema.1399">
+    <title lang="en">My Name Is Farah</title>
+  </programme>
+  <programme start="20261221211500 +0100" stop="20261221220000 +0100" channel="elcinema.1399">
+    <title lang="en">El Leaba 3: El Laeb Mae El Kobar</title>
+  </programme>
+  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="elcinema.1399">
+    <title lang="en">Stiletto</title>
   </programme>
   <programme start="20261219163500 +0100" stop="20261219171500 +0100" channel="elcinema.1401">
     <title lang="en">Maristan</title>
-  </programme>
-  <programme start="20261218063000 +0100" stop="20261218073000 +0100" channel="elcinema.1405">
-    <title lang="en">Establishment: Osman S1</title>
-  </programme>
-  <programme start="20261218073000 +0100" stop="20261218083000 +0100" channel="elcinema.1405">
-    <title lang="en">Ezel S1</title>
-  </programme>
-  <programme start="20261218083000 +0100" stop="20261218093000 +0100" channel="elcinema.1405">
-    <title lang="en">Cherry Season</title>
-  </programme>
-  <programme start="20261218093000 +0100" stop="20261218103000 +0100" channel="elcinema.1405">
-    <title lang="en">My Siblings S3</title>
-  </programme>
-  <programme start="20261218103000 +0100" stop="20261218113000 +0100" channel="elcinema.1405">
-    <title lang="en">Hercai</title>
-  </programme>
-  <programme start="20261218113000 +0100" stop="20261218123000 +0100" channel="elcinema.1405">
-    <title lang="en">Far Away</title>
-  </programme>
-  <programme start="20261218123000 +0100" stop="20261218133000 +0100" channel="elcinema.1405">
-    <title lang="en">Aşk Laftan Anlamaz</title>
-  </programme>
-  <programme start="20261218133000 +0100" stop="20261218143000 +0100" channel="elcinema.1405">
-    <title lang="en">Establishment: Osman S1</title>
-  </programme>
-  <programme start="20261218143000 +0100" stop="20261218153000 +0100" channel="elcinema.1405">
-    <title lang="en">Ezel S1</title>
   </programme>
   <programme start="20261218153000 +0100" stop="20261218163000 +0100" channel="elcinema.1405">
     <title lang="en">Cherry Season</title>
@@ -10648,6 +10231,33 @@
     <title lang="en">My Siblings S3</title>
   </programme>
   <programme start="20261220223000 +0100" stop="20261220233000 +0100" channel="elcinema.1405">
+    <title lang="en">Hercai</title>
+  </programme>
+  <programme start="20261220233000 +0100" stop="20261221003000 +0100" channel="elcinema.1405">
+    <title lang="en">Far Away</title>
+  </programme>
+  <programme start="20261221003000 +0100" stop="20261221013000 +0100" channel="elcinema.1405">
+    <title lang="en">Establishment: Osman S1</title>
+  </programme>
+  <programme start="20261221163000 +0100" stop="20261221173000 +0100" channel="elcinema.1405">
+    <title lang="en">My Siblings S3</title>
+  </programme>
+  <programme start="20261221173000 +0100" stop="20261221183000 +0100" channel="elcinema.1405">
+    <title lang="en">Ezel S1</title>
+  </programme>
+  <programme start="20261221183000 +0100" stop="20261221193000 +0100" channel="elcinema.1405">
+    <title lang="en">Aşk Laftan Anlamaz</title>
+  </programme>
+  <programme start="20261221193000 +0100" stop="20261221203000 +0100" channel="elcinema.1405">
+    <title lang="en">Establishment: Osman S1</title>
+  </programme>
+  <programme start="20261221203000 +0100" stop="20261221213000 +0100" channel="elcinema.1405">
+    <title lang="en">Far Away</title>
+  </programme>
+  <programme start="20261221213000 +0100" stop="20261221223000 +0100" channel="elcinema.1405">
+    <title lang="en">My Siblings S3</title>
+  </programme>
+  <programme start="20261221223000 +0100" stop="20261221233000 +0100" channel="elcinema.1405">
     <title lang="en">Hercai</title>
   </programme>
 </tv>
